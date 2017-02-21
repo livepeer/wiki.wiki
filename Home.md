@@ -22,7 +22,7 @@ The following components are instrumental parts of the Livepeer vision.
 3. Livepeer Network (LPN)
 4. Livepeer Protocol (LPP)
 
-A coming whitepaper will describe the Livepeer protocol in detail, including how the above components play into the ecosystem. For the time being, the linked wiki pages contain high level descriptions.
+A coming whitepaper will describe the Livepeer protocol in detail, including how the above components play into the ecosystem. For the time being, check out the [Project Overview](Project-Overview) is a great starting point.
 
 ## Community
 
