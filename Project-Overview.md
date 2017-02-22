@@ -20,10 +20,11 @@ The Livepeer project aims to deliver a live video streaming network protocol tha
     * [Further Protocol Research](#further-protocol-research)
         * [Computation Verification](#computation-verification)
         * [Network Efficiency and Avoiding Useless Work](#network-efficiency-and-avoiding-useless-work)
+        * [On-Chain Scalability](#on-chain-scalability)
 * [Use Cases](#use-cases)
-    * [Uncensorable Live Journalism](#uncensorable-live-journalism)
     * [Pay-As-You-Go Content Consumption](#pay-as-you-go-content-consumption)
     * [Auto-Scaling Social Video Services](#auto-scaling-social-video-services)
+    * [Uncensorable Live Journalism](#uncensorable-live-journalism)
     * [Video Enabled DApps](#video-enabled-dapps)
 * [Conclusion](#conclusion)
 * [References](#references)
@@ -147,10 +148,11 @@ The goal of the above high level description is to provide the following incenti
 
 ### Further Protocol Research
 
-While there is lots of research and design work to do in developing and submitting the Livepeer Protocol for peer review, there are two areas of deeper research which will have to be focused on in order to ensure that the network is as secure as possible.
+While there is lots of research and design work to do in developing and submitting the Livepeer Protocol for peer review, there are three areas of deeper research which will have to be focused on in order to ensure that the network is as secure as possible.
 
 1. Computation verification (Proof of transcoding)
 2. Network efficiency and avoiding useless work
+3. On-chain scalability
 
 #### Computation Verification
 
@@ -160,13 +162,13 @@ Computation verification can be summarized by "ensure that the transcoding node 
 
 Whereas (debatable) useless work in Bitcoin or Ethereum occurs when miners broadcast empty blocks with no transactions included, useless work in the Livepeer network would consist of nodes broadcasting empty or useless video that no one wants to consume. Why would they do this? If nodes must transcode and distribute video in order to earn a portion of newly minted token rewards, then incentives could exist for people to control the peer arrangement in the network, and broadcast useless video to do useless work to earn outsized portion of token. The network and protocol will attempt to defend against this using randomized assignment of transcoding jobs and validator roles, and ultimately, economics in the network will incentivize people to participate in a way that maximizes their own outcome without sacrificing the network as a whole. However further research will be conducted at techniques to mitigate this challenge, at the protocol and implementation level.
 
+#### On-Chain Scalability
+
+In an ideal world, the Livepeer Protocol would use evidence of every single transcoding job in order to compute the distribution of the newly minted token. Unfortunately, recording a transaction to include all of this data on chain would be both expensive, and not supported capacity wise by existing blockchain platforms. The Livepeer Protocol attempts to account for this by using random assignment of verifiers, and random inclusion of transcoding evidence on chain, in order to fairly distribute the token in proportion to the amount of work done. However, as the network scales to support more concurrent streams, and more nodes playing the role of transcoder, there are weaknesses with this approach including lower probability of inclusion for nodes with less transcoding power, and more incentives to attempt to avoid unrewarded work for nodes with the ability to precompute or determine whether or not work is likely to be included. The more evidence that can be included on chain the better, and an active area of research within Livepeer will be on chain scalability to efficiently include more transactions and more data per transaction without increasing the cost to the network.
+
 ## Use Cases
 
 The Livepeer project is concerned with decentralizing one-to-many live video broadcast (multicast). This is the **truest** form of media distribution, as it allows a broadcaster to connect directly with their audience in a first-hand manner, free from alterations, after-the-fact interpretation, and spin. Existing centralized solutions can suffer from censorship, third party control over user data/relationship/monetization, and inefficient cost structures around payment for the service. Here are some of the logical use cases for applications and services to be built on top of Livepeer.
-
-### Uncensorable Live Journalism
-
-Current platforms such as Twitter and Facebook provide amazing live video solutions for reaching a large audience, but they're also the first to get blocked or censored in a variety of political conflict situations. Use of a decentralized network such as Livepeer would render it nearly impossible to prevent the word from getting out as to what is really going on _on the ground_ in realtime.
 
 ### Pay-As-You-Go Content Consumption
 
@@ -175,6 +177,10 @@ With a transfer of value transaction baked into the protocol, it is now possible
 ### Auto-scaling Social Video Services
 
 One of the challenges of building consumer video services today is scaling infrastructure to support the demand for the growing number of streams and growing number of consumers as new users are added. A service layer that easily lets developers begin building their video solution on top of the Livepeer Network, which will automatically scale to support any number of streams and viewers as they go, will be a welcome solution to infrastructure developers who would otherwise have to continue provisioning servers, licensing media servers, and efficiently manage resources to handle spikes.
+
+### Uncensorable Live Journalism
+
+Current platforms such as Twitter and Facebook provide amazing live video solutions for reaching a large audience, but they're also the first to get blocked or censored in a variety of political conflict situations. Use of a decentralized network such as Livepeer would render it nearly impossible to prevent the word from getting out as to what is really going on _on the ground_ in realtime.
 
 ### Video Enabled DApps
 
