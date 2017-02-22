@@ -17,8 +17,8 @@ The Livepeer project aims to deliver a live video streaming network protocol tha
     * [Consensus](#consensus)
     * [Verifier Selection](#verifier-selection)
     * [Incentives](#incentives)
-    * [Further Research](#further-research)
-        * [Computation Verification](#computation-verification]
+    * [Further Protocol Research](#further-protocol-research)
+        * [Computation Verification](#computation-verification)
         * [Network Efficiency and Avoiding Useless Work](#network-efficiency-and-avoiding-useless-work)
 * [Use Cases](#use-cases)
     * [Uncensorable Live Journalism](#uncensorable-live-journalism)
