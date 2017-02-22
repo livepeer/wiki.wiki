@@ -6,11 +6,11 @@ The Livepeer project aims to deliver a live video streaming network protocol tha
 
 ## Table of Contents
 
-* [Introduction to the decentralized development stack and the role of live video](#introduction)
-* [Media Server](#media-server)
-* [Network](#network)
-* [Token](#token)
-* [Protocol](#protocol)
+* [Introduction to Livepeer](#introduction-to-livepeer)
+* [Livepeer Media Server](#livepeer-media-server)
+* [Livepeer Network](#livepeer-network)
+* [Livepeer Token](#livepeer-token)
+* [Livepeer Protocol](#livepeer-protocol)
     * [Roles](#roles)
     * [Flow of Value](#flow-of-value)
     * [Newly Minted Token](#newly-minted-token)
@@ -29,7 +29,7 @@ The Livepeer project aims to deliver a live video streaming network protocol tha
 * [References](#references)
 
 
-## Introduction
+## Introduction To Livepeer
 
 The vision of the decentralized web has begun to be realized over the past couple years with the emergence of networks like Ethereum to enable trustless computing, Swarm and IPFS/Filecoin to enable decentralized storage and content distribution, Bitcoin and various token projects to facilitate p2p transfer of value, and decentralized name registries like Blockstack and ENS to provide human accessible names to content and identities. These elements form the basis for decentralized applications (DApps) to be built in the form of largely static or infrequently updated web or mobile content, but at the moment DApps still lack the ability to include streaming media and data in an open and decentralized way. The goal of the Livepeer project is to decentralize live video broadcast over the internet. Right now live video broadcast is
 
@@ -48,7 +48,7 @@ There are four components of the Livepeer project:
 - The Livepeer Token
 - The Livepeer Protocol
 
-## Media Server
+## Livepeer Media Server
 
 The Livepeer Media Server is an open source media server that is capable of taking input streams of live video and audio and transcoding them into alternate formats, transrating it into different bitrates, and transmuxing it into different delivery formats. This is necessary so that a video, recorded in one format and bitrate, can now reach every screen on every device on every platform, each of which may have their own requirements about format and bandwidth restrictions.
 
@@ -58,7 +58,7 @@ Since the Livepeer Media Server is a core component of an economically efficient
 
 The media server can be used as a standalone component in any media streaming application that anyone wishes to build using it, however it is truly powerful as a tool that is running within the Livepeer Network.
 
-## Network
+## Livepeer Network
 
 The Livepeer Network comprises a set of nodes that run the Livepeer Media Server and speak the Livepeer Protocol. The network operates primarily on two types of requests: publishing a stream, and requesting a stream. A publish request is a request to transcode a live video with certain parameters, and to serve the resulting video. A request is an attempt to access an existing live stream that is on the network.
 
@@ -66,7 +66,7 @@ When a node publishes a stream into the network, they can assume that the stream
 
 Nodes will form a p2p groups according to the Kademlia protocol, with parameters defined similarly to the Swarm network topology built on DevP2P library developed as part of the Ethereum project. Nodes will test their peers for latency and throughput capacity to ensure that streams can be relayed through the network with minimal delay. When a stream is requested from a node who currently isn’t yet consuming it, they will either pass on the request to a node who is already consuming it and has relay capacity, or they will become a relay node themselves, consuming the stream in order to pass it on profitably to subsequent requesters.
 
-## Token
+## Livepeer Token
 
 The Livepeer Token will be a protocol token that serves the following purposes:
 
@@ -87,7 +87,7 @@ For running a node to be a profitable endeavor, then it’s necessary that
 
 Assuming competition amongst nodes to win broadcasting business and token rewards, any increase in token value or amount of token that can be earned for performing transcoding will equate to a drop in the cost that must be charged to the broadcaster. This  creates a positive economic effect for broadcasters looking to distribute live video through the Livepeer Network.
 
-## Protocol
+## Livepeer Protocol
 
 The Livepeer Protocol specification will lay out the various roles in the Livepeer Network, the various transactions types supported, the cryptoeconomic security measures in place to prevent collusion, and the token distribution mechanics. Look for a detailed whitepaper to be released prior to widescale token distribution and live network deployment. As a high level summary, the Livepeer protocol will operate as follows.
 
