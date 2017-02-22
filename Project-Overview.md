@@ -17,6 +17,9 @@ The Livepeer project aims to deliver a live video streaming network protocol tha
     * [Consensus](#consensus)
     * [Verifier Selection](#verifier-selection)
     * [Incentives](#incentives)
+    * [Further Research](#further-research)
+        * [Computation Verification](#computation-verification]
+        * [Network Efficiency and Avoiding Useless Work](#network-efficiency-and-avoiding-useless-work)
 * [Use Cases](#use-cases)
     * [Uncensorable Live Journalism](#uncensorable-live-journalism)
     * [Pay-As-You-Go Content Consumption](#pay-as-you-go-content-consumption)
@@ -142,6 +145,21 @@ The goal of the above high level description is to provide the following incenti
 - Nodes want to vote for properly acting verifiers because it ensures the efficient performance of the protocol, therefore increasing demand for the token, which they hold.
 - Nodes want to relay video because they earn token if they are serving the same content to multiple users, and it adds scale to the network which increases the value of the network and potential demand for the token.
 
+### Further Protocol Research
+
+While there is lots of research and design work to do in developing and submitting the Livepeer Protocol for peer review, there are two areas of deeper research which will have to be focused on in order to ensure that the network is as secure as possible.
+
+1. Computation verification (Proof of transcoding)
+2. Network efficiency and avoiding useless work
+
+#### Computation Verification
+
+Computation verification can be summarized by "ensure that the transcoding node actually outputted a correct transcoding of the original content." It would be bad if a transcoding node could accept a transcoding job, just output zero-bytes, and get credit for it in the process of earning newly minted token. The Livepeer protocol will defend against this through the process of computation verification, as inspired by [Ethereum Computation Markets](http://www.ethereum-computation-market.com/), [Truebit](https://chriseth.github.io/notes/talks/truebit/#/), and Computational Courts, however there are practical challenges to using these solutions today. They are at various stages of concept to production readiness, there are many transcoding algorithms, which are computationally complex and not necessarily deterministic depending on parameters, and verifying these algorithms on chain may be prohibitively expensive or infeasible. Livepeer will contribute to the active research in these areas, and find the best solution that applies to the specific problem of proof of transcoding with a limited set of protocol enabled operations.
+
+#### Network Efficiency and Avoiding Useless Work
+
+Whereas (debatable) useless work in Bitcoin or Ethereum occurs when miners broadcast empty blocks with no transactions included, useless work in the Livepeer network would consist of nodes broadcasting empty or useless video that no one wants to consume. Why would they do this? If nodes must transcode and distribute video in order to earn a portion of newly minted token rewards, then incentives could exist for people to control the peer arrangement in the network, and broadcast useless video to do useless work to earn outsized portion of token. The network and protocol will attempt to defend against this using randomized assignment of transcoding jobs and validator roles, and ultimately, economics in the network will incentivize people to participate in a way that maximizes their own outcome without sacrificing the network as a whole. However further research will be conducted at techniques to mitigate this challenge, at the protocol and implementation level.
+
 ## Use Cases
 
 The Livepeer project is concerned with decentralizing one-to-many live video broadcast (multicast). This is the **truest** form of media distribution, as it allows a broadcaster to connect directly with their audience in a first-hand manner, free from alterations, after-the-fact interpretation, and spin. Existing centralized solutions can suffer from censorship, third party control over user data/relationship/monetization, and inefficient cost structures around payment for the service. Here are some of the logical use cases for applications and services to be built on top of Livepeer.
@@ -156,7 +174,7 @@ With a transfer of value transaction baked into the protocol, it is now possible
 
 ### Auto-scaling Social Video Services
 
-One of the challenge of building consumer video services today is scaling infrastructure to support the demand for the growing number of streams and growing number of consumers as new users are added. A service layer that easily lets developers begin building their video solution on top of the Livepeer Network, which will automatically scale to support any number of streams and viewers as they go, will be a welcome solution to infrastructure developers who would otherwise have to continue provisioning servers, licensing media servers, and efficiently manage resources to handle spikes.
+One of the challenges of building consumer video services today is scaling infrastructure to support the demand for the growing number of streams and growing number of consumers as new users are added. A service layer that easily lets developers begin building their video solution on top of the Livepeer Network, which will automatically scale to support any number of streams and viewers as they go, will be a welcome solution to infrastructure developers who would otherwise have to continue provisioning servers, licensing media servers, and efficiently manage resources to handle spikes.
 
 ### Video Enabled DApps
 
@@ -164,7 +182,7 @@ Decentralized apps (DApps) are beginning to emerge, driven largely by the Ethere
 
 ## Conclusion
 
-In conclusion, in the short term the Livepeer Project enables decentralized live video broadcast with incentives to the network for the first time, and in the long term the fact that the protocol is open and incentive based will try to result in a network which is cheaper to use for broadcasters than existing centralized solutions. The project is open for contributions on all fronts, so please don't hesitate to get in touch and get involved.
+In conclusion, in the short term the Livepeer Project enables decentralized live video broadcast with incentives to the network for the first time, and in the long term the fact that the protocol is open and incentive based will result in a network which is cheaper to use for broadcasters than existing centralized solutions. The project is open for contributions on all fronts, so please don't hesitate to get in touch and get involved.
 
 ## References
 
