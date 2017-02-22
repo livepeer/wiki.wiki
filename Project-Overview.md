@@ -2,7 +2,29 @@
 
 ## Abstract
 
-The Livepeer project aims to deliver a live video streaming network protocol that is fully decentralized, highly scalable, crypto token incentivized, and results in a solution which is cheaper to a decentralized app developer or broadcaster than using traditional centralized live video solutions. In this document we present the core components of the Livepeer project: Livepeer Media Server, Livepeer Network, Livepeer Token, and Livepeer Protocol, and describe their role in creating a cryptoeconomically secure platform for live video broadcast.
+The Livepeer project aims to deliver a live video streaming network protocol that is fully decentralized, highly scalable, crypto token incentivized, and results in a solution which is cheaper to an app developer or broadcaster than using traditional centralized live video solutions. In this document we present the core components of the Livepeer project: Livepeer Media Server, Livepeer Network, Livepeer Token, and Livepeer Protocol, and describe their role in creating a cryptoeconomically secure platform for live video broadcast.
+
+## Table of Contents
+
+* [Introduction to the decentralized development stack and the role of live video](#introduction)
+* [Media Server](#media-server)
+* [Network](#network)
+* [Token](#token)
+* [Protocol](#protocol)
+    * [Roles](#roles)
+    * [Flow of Value](#flow-of-value)
+    * [Newly Minted Token](#newly-minted-token)
+    * [Consensus](#consensus)
+    * [Verifier Selection](#verifier-selection)
+    * [Incentives](#incentives)
+* [Use Cases](#use-cases)
+    * [Uncensorable Live Journalism](#uncensorable-live-journalism)
+    * [Pay-As-You-Go Content Consumption](#pay-as-you-go-content-consumption)
+    * [Auto-Scaling Social Video Services](#auto-scaling-social-video-services)
+    * [Video Enabled DApps](#video-enabled-dapps)
+* [Conclusion](#conclusion)
+* [References](#references)
+
 
 ## Introduction
 
@@ -88,9 +110,22 @@ As described in the roles above, the value in the network will flow from the bro
 
 Token will be minted by the protocol on a predictable schedule, beginning with a fixed inflation rate, and diminishing on a known schedule, until it hits a minimum inflation rate, at which point it will remain constant. Token will be distributed to transcoding nodes in proportion to the amount of work that they performed in transcoding streams. Token will also be distributed to verifiers, and to nodes who stake token to participate in the verifier election process.
 
+### Consensus
+
+There are two levels of consensus in the Livepeer Protocol. The first, the state of the current ledger of the Livepeer Token balances, and validation of all transactions which transfer token from one account to another, is provided via the Ethereum blockchain. As an ERC20 token, balances and transactions will benefit from the same level of security as Ether itself, secured by the hash power of the Ethereum mining operations and eventually the Casper proof of stake algorithm.
+
+The second level of consensus is unique to the Livepeer protocol, and will govern how the newly minted Livepeer Token is distributed in proportion to the amount of work that nodes in the network performed in order to transcode and verify live streams. This will operate on the delegated proof of stake consensus algorithm (DPOS). Verifiers (witnesses) will be elected to play a special role in the network consisting of two responsibilities:
+
+1. Verifying that the work done by a transcoding node was done correctly.
+2. Including proof of proper transcoding transactions in blocks, which the protocol will use as input to determine the allocation of newly minted Livepeer Token.
+
+Essentially, verifiers will play the role of block producers. They will earn a portion of the block reward for playing this role, and will be incentivized to act honestly, lest they lose the valuable position of holding this role.
+
 ### Verifier selection
 
-Livepeer protocol will operate on the delegated proof of stake consensus algorithm (DPOS). Nodes will optionally stake their existing Livepeer token in order to elect a fixed number of verifiers, who will be expected to be running efficient hardware setups in order to perform the role of verification of transcoding jobs performed on the network. Protocol determined network params will determine the number of verifiers, the number of verifications that must be performed on each stream, and the routing procedure to randomly route verification jobs for streams to the verifiers in an even distribution. In return for staking token in order to participate in the election process, nodes will receive interest on their staked amount as a parameter determined by the network. Verifiers will also receive a portion of the block reward in exchange for performing verifications.
+Nodes will optionally stake their existing Livepeer token in order to elect a fixed number of verifiers, who will be expected to be running efficient hardware setups in order to perform the role of verification of transcoding jobs performed on the network. Protocol determined network params will determine the number of verifiers, the number of verifications that must be performed on each stream, and the routing procedure to randomly route verification jobs for streams to the verifiers in an even distribution. In return for staking token in order to participate in the election process, nodes will receive interest on their staked amount as a parameter determined by the network. Verifiers will also receive a portion of the block reward in exchange for performing verifications.
+
+The protocol will also determine the appropriate time periods required for staking, for withdrawing stake, and for casting and changing votes for verifiers. These tunable parameters will move to ensure that the network operates in a game theoretically secure manner that also keeps up with the demand for transcoding verifications across the network.
 
 ### Verification procedure
 
@@ -106,6 +141,30 @@ The goal of the above high level description is to provide the following incenti
 - Nodes want to stake their token in order to earn interest on it.
 - Nodes want to vote for properly acting verifiers because it ensures the efficient performance of the protocol, therefore increasing demand for the token, which they hold.
 - Nodes want to relay video because they earn token if they are serving the same content to multiple users, and it adds scale to the network which increases the value of the network and potential demand for the token.
+
+## Use Cases
+
+The Livepeer project is concerned with decentralizing one-to-many live video broadcast (multicast). This is the **truest** form of media distribution, as it allows a broadcaster to connect directly with their audience in a first-hand manner, free from alterations, after-the-fact interpretation, and spin. Existing centralized solutions can suffer from censorship, third party control over user data/relationship/monetization, and inefficient cost structures around payment for the service. Here are some of the logical use cases for applications and services to be built on top of Livepeer.
+
+### Uncensorable Live Journalism
+
+Current platforms such as Twitter and Facebook provide amazing live video solutions for reaching a large audience, but they're also the first to get blocked or censored in a variety of political conflict situations. Use of a decentralized network such as Livepeer would render it nearly impossible to prevent the word from getting out as to what is really going on _on the ground_ in realtime.
+
+### Pay-As-You-Go Content Consumption
+
+With a transfer of value transaction baked into the protocol, it is now possible for broadcasters to charge viewers directly for the consumption of their live broadcast, without requiring a credit card, account, or control over user identity via a centralized platform. This has applications in education (pay to attend an online course), events (pay to view a concert or live sporting event), entertainment (pay to watch a gamer or performer's live stream), and many other use cases - all while preserving the privacy of the viewer, and allowing them to pay for only what they consume directly to the broadcaster.
+
+### Auto-scaling Social Video Services
+
+One of the challenge of building consumer video services today is scaling infrastructure to support the demand for the growing number of streams and growing number of consumers as new users are added. A service layer that easily lets developers begin building their video solution on top of the Livepeer Network, which will automatically scale to support any number of streams and viewers as they go, will be a welcome solution to infrastructure developers who would otherwise have to continue provisioning servers, licensing media servers, and efficiently manage resources to handle spikes.
+
+### Video Enabled DApps
+
+Decentralized apps (DApps) are beginning to emerge, driven largely by the Ethereum ecosystem. However, to date there hasn't been a viable solution for embedding live video within a DApp without using a centralized solution or limiting the number of consuming clients based on the constraints of WebRTC. By introducing Livepeer to the stack, an application can be fully decentralized, yet still contain live video, at scale, to as many users as wish to consume it.
+
+## Conclusion
+
+In conclusion, in the short term the Livepeer Project enables decentralized live video broadcast with incentives to the network for the first time, and in the long term the fact that the protocol is open and incentive based will try to result in a network which is cheaper to use for broadcasters than existing centralized solutions. The project is open for contributions on all fronts, so please don't hesitate to get in touch and get involved.
 
 ## References
 
