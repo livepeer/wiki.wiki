@@ -4,7 +4,7 @@ The Livepeer project is very early, and as such, the full scope of what needs to
 
 | Milestone | Description | Target Date |
 |-----------|-------------|-------------|
-| **Proof of concept** | Create a P2P network in which video can be broadcast, consumed, and propagated along at scale. | |
+| **Proof of concept** | Create a P2P network in which video can be broadcast, consumed, and propagated along at scale. Launch a toynet. | |
 | **Alpha** | Protocol is designed, and incentives are implemented within the network. LPMS remains limited in functionality. Launch a testnet. | | 
 | **Beta** | LPMS supports majority of functionality to support common live streaming use cases and prepare streams to reach every device. Initial token is distributed. Go to main net. | |
 | **1.0** | Production ready protocol, incentives, LPMS, and user facing client software to bring Livepeer as a solution to end users (existing broadcasters). | |
@@ -13,9 +13,84 @@ The Livepeer project is very early, and as such, the full scope of what needs to
 ## Project Specific Roadmaps
 
 ### Livepeer Protocol
+- [ ] Whitepaper. Rest to follow.
 
 ### Livepeer Media Server
 
+- [ ] Input Sources
+  - [x] Input over RTMP
+  - [ ] Input over HLS
+- [ ] Output Formats
+  - [x] Output over RTMP
+  - [ ] Output over HLS
+  - [ ] Output over MPEG-DASH
+- [ ] Transcoding
+  - [x] H264
+  - [ ] Multiple bitrates via configuration
+- [ ] Audio
+  - [ ] TBD audio formats
+- [ ] Other features
+  - [ ] Thumbnail generation
+  - [ ] Closed captioning
+  - [ ] DVR
+  - [ ] Stream splicing
+  - [ ] Advertising support
+  - [ ] Analytics
+- [ ] Extensibility
+  - [ ] Frame by frame processing and computation
+
+
 ### Livepeer Token
 
+- [ ] Smart contract implementation
+- [ ] Testnet deployment
+- [ ] Peer review
+- [ ] Bug bounty
+- [ ] Crowd distribution
+- [ ] Main net deployment
+
 ### Livepeer Network
+
+- [ ] Nodes
+  - [ ] Golang node implementation
+  - [ ] OS X light client implementation (SDK)
+    - [ ] Embedding Livepeer video into an iOS app
+    - [ ] Broadcast from iOS app
+  - [ ] Javascript node implementation
+  - [ ] Android light client implementation
+    - [ ] Embedding Livepeer video into an Android app
+    - [ ] Broadcast from Android app
+- [ ] Toynet
+  - [x] Bootnodes deployed
+  - [x] Visualization server deployed
+  - [x] p2p network forms and propagates messages and videos
+  - [ ] Basic transcoding operations and multiple outputs per input
+  - [x] Any node can broadcast video and any node can request/consume video
+- [ ] Testnet
+  - [ ] Protocol token in use and exchanged for content distribution
+  - [ ] Incentives for transcoding
+  - [ ] Verifier role filled via delegation
+  - [ ] Verification performed
+  - [ ] Experimental market based pricing for transcoding
+- [ ] Mainnet...
+
+### Client
+
+As infrastructure, Livepeer is focused more on the protocol layer than the client/application layer. Still, it would be useful to the ecosystem if users had an easy to use client to test out sending and consuming a live stream without having to drop down into the protocol level details. This section outlines sample client goals for this purpose.
+
+- [ ] Web based client
+  - [ ] Broadcast via web cam
+  - [ ] Consume via web browser interface
+- [ ] iOS client
+  - [ ] Broadcast via iOS app
+  - [ ] Share out link to consume via web or mobile browser
+  - [ ] Bonus points if it deeplinks into the app to consume natively
+- [ ] Android client
+  - [ ] Broadcast via Android app
+  - [ ] Share out link to consume via web or mobile browser
+  - [ ] Bonus points if it deeplinks into the app to consume natively
+- [ ] Desktop client
+  - [ ] OBS-style broadcasting dashboard that runs natively on desktop (TBD)
+
+
+
