@@ -9,9 +9,9 @@ The Livepeer Project is aiming to deliver an incentivized solution for decentral
 
 ## Current Status
 
-Livepeer is in the early stages, and is actively under development. The [development edge](https://github.com/livepeer/go-ethereum/tree/livepeer) is a [spike](https://en.wikipedia.org/wiki/Spike_(software_development)) built on top of Ethereum's DevP2P and Swarm, aimed at creating a P2P network that is capable of broadcasting live video, consuming video, and relaying video amongst intermediate nodes. Following the proof of concept, the project will work towards implementing the full protocol and getting to a live test network.
+Livepeer is in the early stages, and is actively under development. The [development edge](https://github.com/livepeer/go-livepeer) is a [spike](https://en.wikipedia.org/wiki/Spike_(software_development)) built on top of Ethereum's DevP2P and Swarm, aimed at creating a P2P network that is capable of broadcasting live video, consuming video, and relaying video amongst intermediate nodes. There is a very limited [toy network](Toynet) running that nodes can join.
 
-For information on development targets and timelines, see our [Roadmap](Roadmap).
+Following the proof of concept, the project will work towards implementing the full protocol and getting to a live test network. For information on development targets and timelines, see our [Roadmap](Roadmap).
 
 ## Project Information
 
@@ -22,13 +22,14 @@ The following components are instrumental parts of the Livepeer vision.
 3. Livepeer Network (LPN)
 4. Livepeer Protocol (LPP)
 
-A coming whitepaper will describe the Livepeer protocol in detail, including how the above components play into the ecosystem. For the time being, check out the [Project Overview](Project-Overview) is a great starting point.
+A coming whitepaper will describe the Livepeer protocol in detail, including how the above components play into the ecosystem. The [Project Overview](Project-Overview) is a great starting point.
 
 ## Community
 
 The Livepeer community can be found at:
 
+* [livepeer.org](http://livepeer.org)
 * Gitter
-* Github
+* [Github](https://github.com/livepeer)
 * Forum
 * Twitter
