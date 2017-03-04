@@ -20,4 +20,4 @@ LPMS is a work in progress, but it is currently built on top of the following op
 * [Joy4](https://github.com/nareix/joy4) - Go media server project with RTMP implementation.
 * [SRS](https://github.com/ossrs/srs) - C++ media server project with HLS support.
 
-LPMS is developed in Go and is an open project always looking for contributors. It is currently being spiked as part of the [livepeer branch](https://github.com/livepeer/go-ethereum/tree/livepeer) proof of concept, but will be extracted out into its own project shortly.
+LPMS is developed in Go and is an open project always looking for contributors. It is currently being spiked as part of the [livepeer node](https://github.com/livepeer/go-livepeer) proof of concept, but will be extracted out into its own project shortly.
