@@ -22,12 +22,17 @@ The Livepeer project is very early, and as such, the full scope of what needs to
   - [ ] Input over HLS
 - [ ] Output Formats
   - [x] Output over RTMP
+  - [x] Output over FLV
   - [ ] Output over HLS
   - [ ] Output over MPEG-DASH
-- [ ] Transcoding
+- [ ] Supported Codecs
   - [x] H264
+  - [ ] VP8
+  - [ ] VP9
   - [ ] Multiple bitrates via configuration
 - [ ] Audio
+  - [x] AAC
+  - [ ] MP3
   - [ ] TBD audio formats
 - [ ] Other features
   - [ ] Thumbnail generation
