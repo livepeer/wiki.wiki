@@ -81,6 +81,7 @@ As infrastructure, Livepeer is focused more on the protocol layer than the clien
 - [ ] Web based client
   - [ ] Broadcast via web cam
   - [ ] Consume via web browser interface
+  - [ ] Livepeer.js client library for web interoperability with a local Livepeer node.
 - [ ] iOS client
   - [ ] Broadcast via iOS app
   - [ ] Share out link to consume via web or mobile browser
