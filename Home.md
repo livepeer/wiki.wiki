@@ -29,7 +29,6 @@ A coming whitepaper will describe the Livepeer protocol in detail, including how
 The Livepeer community can be found at:
 
 * [livepeer.org](http://livepeer.org)
-* Gitter
+* [Gitter Chat](http://gitter.im/livepeer/Lobby)
 * [Github](https://github.com/livepeer)
-* Forum
-* Twitter
+* [Forum](http://forum.livepeer.org)
