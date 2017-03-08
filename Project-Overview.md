@@ -32,15 +32,15 @@ The Livepeer project aims to deliver a live video streaming network protocol tha
 
 ## Introduction To Livepeer
 
-The vision of the decentralized web has begun to be realized over the past couple years with the emergence of networks like Ethereum to enable trustless computing, Swarm and IPFS/Filecoin to enable decentralized storage and content distribution, Bitcoin and various token projects to facilitate p2p transfer of value, and decentralized name registries like Blockstack and ENS to provide human accessible names to content and identities. These elements form the basis for decentralized applications (DApps) to be built in the form of largely static or infrequently updated web or mobile content, but at the moment DApps still lack the ability to include streaming media and data in an open and decentralized way. The goal of the Livepeer project is to decentralize live video broadcast over the internet. Right now live video broadcast is
+The vision of the decentralized web has begun to be realized over the past couple years with the emergence of networks like [Ethereum](http://ethereum.org) to enable trustless computing, [Swarm](http://swarm-gateways.net/bzz:/theswarm.eth/) and [IPFS/Filecoin](http://ipfs.io) to enable decentralized storage and content distribution, Bitcoin and various token projects to facilitate p2p transfer of value, and decentralized name registries like [Blockstack](http://blockstack.org) and [ENS](http://ens.readthedocs.io/en/latest/introduction.html) to provide human accessible names to content and identities [1]. These elements form the basis for decentralized applications (DApps) to be built in the form of largely static or infrequently updated web or mobile content, but at the moment DApps still lack the ability to include streaming media and data in an open and decentralized way. The goal of the Livepeer project is to decentralize live video broadcast over the internet. Right now live video broadcast is
 
 A) Growing at a rapid pace, across many categories including social, events, iOT, and enterprise. This trend that is likely to accelerate with the introduction of VR and 4K, and the cheap availability of high quality video cameras embedded on every phone and device.
 
 B) Centralized. Almost all live broadcasts over the internet run through centralized media servers, and then are distributed via centralized CDNs. WebRTC allows P2P video, but the computational requirements and bandwidth requirements required to serve to many users make it prohibitive to do a live broadcast to more than a couple clients over webRTC.
 
-C) Expensive. It can cost upwards of $4500 to purchase a professional media server software license for one server or $500+/month to run a single cloud instance capable of processing and distributing a couple concurrent streams to a couple hundred users. Cloud services can cost even more. For large broadcasts like major sporting events, the publisher needs to buy up a large amount of the capacity of every CDN in existence, just to run one broadcast for a couple of hours. See [2]
+C) Expensive. It can cost upwards of $4500 to purchase a professional media server software license for one server or $500+/month to run a single cloud instance capable of processing and distributing a couple concurrent streams to a couple hundred users. Cloud services can cost even more. For large broadcasts like major sporting events, the publisher needs to buy up a large amount of the capacity of every CDN in existence, just to run one broadcast for a couple of hours [2].
 
-A fully decentralized P2P solution, where nodes contributed their own computation and bandwidth in service of streaming live video would be more scalable, as there would be no limit to the number of connections that could be served. This technology is certainly available to a certain extent, but to date, there has been no incentive to get users to run nodes that provide this functionality, nor has there been proper funding for the development of an open protocol that can facilitate this in a way that benefits the entire internet rather than one centralized company. However, with the recent emergence of crypto token powered protocols, there is now an opportunity to simultaneously incentivize users to contribute computation and bandwidth towards live video broadcast, in a way that aligns with financing the development of an open media server solution capable of delivering live streamed video according to all the latest standards and formats required to reach the full range of devices. Additionally, the economic actions traditionally seen as a result of token powered protocols indicate that the cost to the broadcaster in order to use the Livepeer network could be cheaper than the cost of any centralized solution.
+A fully decentralized P2P solution, where nodes contributed their own computation and bandwidth in service of streaming live video would be more scalable, as there would be no limit to the number of connections that could be served. This technology is certainly available to a certain extent, but to date, there has been no incentive to get users to run nodes that provide this functionality, nor has there been proper funding for the development of an open protocol that can facilitate this in a way that benefits the entire internet rather than one centralized company. However, with the recent emergence of crypto token powered protocols [3, 4], there is now an opportunity to simultaneously incentivize users to contribute computation and bandwidth towards live video broadcast, in a way that aligns with financing the development of an open media server solution capable of delivering live streamed video according to all the latest standards and formats required to reach the full range of devices. Additionally, the economic actions traditionally seen as a result of token powered protocols indicate that the cost to the broadcaster in order to use the Livepeer network could be cheaper than the cost of any centralized solution.
 
 There are four components of the Livepeer project:
 
@@ -51,7 +51,7 @@ There are four components of the Livepeer project:
 
 ## Livepeer Media Server
 
-The Livepeer Media Server is an open source media server that is capable of taking input streams of live video and audio and transcoding them into alternate formats, transrating it into different bitrates, and transmuxing it into different delivery formats. This is necessary so that a video, recorded in one format and bitrate, can now reach every screen on every device on every platform, each of which may have their own requirements about format and bandwidth restrictions.
+The Livepeer Media Server is an open source media server that is capable of taking input streams of live video and audio and transcoding them into alternate encodings, transrating it into different bitrates, and transmuxing it into different delivery formats. This is necessary so that a video, recorded in one format and bitrate, can now reach every screen on every device on every platform, each of which may have their own requirements about format and bandwidth restrictions.
 
 There is no shortage of media server solutions on the market, however most are proprietary, developed and sold by a single company, are not open source, and come with high costs or licensing fees. The open source solutions are limited, and are typically incomplete, out of date, lack support, or require you to upgrade to proprietary service packages in order to receive the full set of features.
 
@@ -65,7 +65,7 @@ The Livepeer Network comprises a set of nodes that run the Livepeer Media Server
 
 When a node publishes a stream into the network, they can assume that the stream will be transcoded into whatever formats they request (and pay for), and that the network will scale to distribute the stream to as many nodes are requesting it.
 
-Nodes will manage their own peer groups following a Kademlia style protocol. Nodes will test their peers for latency and throughput capacity to ensure that streams can be relayed through the network with minimal delay. When a stream is requested from a node who currently isn’t yet consuming it, they will either pass on the request to a node who is already consuming it and has relay capacity, or they will become a relay node themselves, consuming the stream in order to pass it on profitably to subsequent requesters. The protocol will dictate the routing procedure to follow for requesting a stream from the proper node and routing transcoding and verification jobs to the proper nodes.
+Nodes will manage their own peer groups following a Kademlia style protocol [9]. Nodes will test their peers for latency and throughput capacity to ensure that streams can be relayed through the network with minimal delay. When a stream is requested from a node who currently isn’t yet consuming it, they will either pass on the request to a node who is already consuming it and has relay capacity, or they will become a relay node themselves, consuming the stream in order to pass it on profitably to subsequent requesters. The protocol will dictate the routing procedure to follow for requesting a stream from the proper node and routing transcoding and verification jobs to the proper nodes.
 
 <img src="https://dl.dropboxusercontent.com/u/21521/livepeer/networkviz.png" width=500 alt="Livepeer Network Visualization">  
 *A network with one broadcaster, four nodes consuming the stream, and two nodes relaying the stream without consuming it.*
@@ -74,11 +74,11 @@ Nodes will manage their own peer groups following a Kademlia style protocol. Nod
 
 The Livepeer Token will be a protocol token that serves the following purposes:
 
-- It serves as a staking mechanism in a delegated proof of stake system, in which witnesses are elected to participate in a protocol to govern the distribution of new Livepeer token. The token is necessary in order to secure the distribution against a number of attacks. More below in the protocol section.
 - It serves as the fuel for broadcasting live video through the Livepeer network.
-- It is a unit of account that is specific to the Livepeer ecosystem, which forms the basis of a SectorCoin concept, applicable to additional functionality to be introduced in the future. Services such as DVR, closed captioning, analytics can all plug into the Livepeer ecosystem using the Livepeer token as a transfer of value.
+- It serves as a staking mechanism in a delegated proof of stake system, in which verifiers are elected to participate in a protocol to govern the distribution of new Livepeer token. The token is necessary in order to secure the distribution against a number of attacks. More below in the protocol section.
+- It is a unit of account that is specific to the Livepeer ecosystem, which forms the basis of a SectorCoin concept, applicable to additional functionality to be introduced in the future [5]. Services such as DVR, closed captioning, analytics can all plug into the Livepeer ecosystem using the Livepeer token as a transfer of value.
 
-The ledger of token balances and double spend prevention will be provided and secured by the underlying blockchain consensus mechanism. This will be an inflationary currency in which new token is issued to nodes who run the Livepeer Media Server and perform transcoding, in proportion to the amount of work that they contributed to the network. The incentive of earning token will offset a portion of the fee that would otherwise have to be charged to the broadcaster in order to perform transcoding.
+The ledger of token balances and double spend prevention will be provided and secured by the underlying blockchain consensus mechanism. This will be an inflationary token in which new token is issued to nodes who run the Livepeer Media Server and perform transcoding, in proportion to the amount of work that they contributed to the network. The incentive of earning token will offset a portion of the fee that would otherwise have to be charged to the broadcaster in order to perform transcoding.
 
 `R` = Cost of resources to actually perform N units of transcoding (CPU + bandwidth)  
 `T` = Token reward that can be expected for performing N units of transcoding  
@@ -121,12 +121,12 @@ Token will be minted by the protocol on a predictable schedule, beginning with a
 
 There are two levels of consensus in the Livepeer Protocol. The first, the state of the current ledger of the Livepeer Token balances, and validation of all transactions which transfer token from one account to another, is provided via the consensus algorithm in the underlying blockchain that the Livepeer token is issued on. As a  token issued on an existing blockchain, balances and transactions will benefit from the same level of security as the blockchain's native token itself, secured by the hash power of the mining operations or underlying proof of stake algorithm.
 
-The second level of consensus is unique to the Livepeer protocol, and will govern how the newly minted Livepeer Token is distributed in proportion to the amount of work that nodes in the network performed in order to transcode and verify live streams. This will operate on the delegated proof of stake consensus algorithm (DPOS). Verifiers (witnesses) will be elected to play a special role in the network consisting of two responsibilities:
+The second level of consensus is unique to the Livepeer protocol, and will govern how the newly minted Livepeer Token is distributed in proportion to the amount of work that nodes in the network performed in order to transcode and verify live streams. This will operate on a delegated proof of stake consensus algorithm (DPOS) [6]. Verifiers (witnesses) will be elected to play a special role in the network consisting of two responsibilities:
 
 1. Verifying that the work done by a transcoding node was done correctly.
-2. Including proof of proper transcoding transactions in blocks, which the protocol will use as input to determine the allocation of newly minted Livepeer Token.
+2. Including proof of proper transcoding transactions on chain, which the protocol will use as input to determine the allocation of newly minted Livepeer Token.
 
-Essentially, verifiers will play the role of block producers. They will earn a portion of the block reward for playing this role, and will be incentivized to act honestly, lest they lose the valuable position of holding this role.
+Essentially, verifiers will play an analogous role to block producers. They will earn a portion of the block reward for playing this role, and will be incentivized to act honestly, lest they lose the valuable position of holding this role.
 
 ### Verifier selection
 
@@ -136,7 +136,7 @@ The protocol will also determine the appropriate time periods required for staki
 
 ### Verification procedure
 
-The protocol will route verification requests from the broadcaster to the correct verifier. The verifier will observe randomly (protocol-determined) portions of the broadcast stream, either in real time or as temporarily stored on a decentralized storage network. It will similarly observe the same portions of the output stream, and perform the minimal amount of transcoding necessary in order to verify the output. It will submit signed proofs of the origin stream, transcoded stream, and verification process to the protocol, so that the protocol can correctly validate the process and include the transcoding node's work in the block reward calculation. In the case of a failed verification, the nodes can participate in a litigation procedure (see [further research](#further-protocol-research) section), in which they can prove whether the work was in fact done, or not done correctly, and potentially lose a deposit stake as part of the resolution process. (See upcoming whitepaper for technical details of this process).
+The protocol will route verification requests from the broadcaster to the correct verifier. The verifier will observe randomly (protocol-determined) portions of the broadcast stream, either in real time or as temporarily stored on a decentralized storage network. It will similarly observe the same portions of the output stream, and perform the minimal amount of transcoding necessary in order to verify the output. It will submit signed proofs of the origin stream, transcoded stream, and verification process to the protocol, so that the protocol can correctly validate the process and include the transcoding node's work in the block reward calculation. In the case of a failed verification, the nodes can participate in a litigation procedure (see [further research](#further-protocol-research) section), in which they can prove whether the work was in fact done, or not done correctly, and potentially lose a deposit stake as part of the resolution process [8]. (See upcoming whitepaper for technical details of this process).
 
 ### Incentives
 
@@ -146,8 +146,8 @@ The goal of the above high level description is to provide the following incenti
 - Transcoding nodes don’t want to cheat at transcoding, because they will be caught and lose a deposit of larger than they can gain by cheating.
 - Verification nodes want to do a good job verifying so that they can continue to hold the valuable role of verifier, which pays a nice block reward. If they cheat or do a poor job, which will be transparent on the blockchain, they will be elected out and lose this role.
 - Nodes want to stake their token in order to earn interest on it.
-- Nodes want to vote for properly acting verifiers because it ensures the efficient performance of the protocol, therefore increasing demand for the token, which they hold.
-- Nodes want to relay video because they earn token if they are serving the same content to multiple users, and it adds scale to the network which increases the value of the network and potential demand for the token.
+- Nodes want to vote for properly acting verifiers because it ensures the efficient performance of the protocol, therefore increasing demand for the token.
+- Nodes want to relay video because they earn token if they are serving the same content to multiple users, and it adds scale to the network which increases the utility of the network and potential demand for the token.
 
 ### Further Protocol Research
 
@@ -159,7 +159,7 @@ While there is lots of research and design work to do in developing and submitti
 
 #### Computation Verification
 
-Computation verification can be summarized by "ensure that the transcoding node actually outputted a correct transcoding of the original content." It would be bad if a transcoding node could accept a transcoding job, just output zero-bytes, and get credit for it in the process of earning newly minted token. The Livepeer protocol will defend against this through the process of computation verification, as inspired by [Ethereum Computation Markets](http://www.ethereum-computation-market.com/), [Truebit](https://chriseth.github.io/notes/talks/truebit/#/), and Computational Courts, however there are practical challenges to using these solutions today. They are at various stages of concept to production readiness, there are many transcoding algorithms, which are computationally complex and not necessarily deterministic depending on parameters, and verifying these algorithms on chain may be prohibitively expensive or infeasible. Livepeer will contribute to the active research in these areas, and find the best solution that applies to the specific problem of proof of transcoding with a limited set of protocol enabled operations.
+Computation verification can be summarized by "ensure that the transcoding node actually outputted a correct transcoding of the original content." It would be bad if a transcoding node could accept a transcoding job, just output zero-bytes, and get credit for it in the process of earning newly minted token. The Livepeer protocol will defend against this through the process of computation verification, as inspired by [Ethereum Computation Markets](http://www.ethereum-computation-market.com/), [Truebit](https://chriseth.github.io/notes/talks/truebit/#/), and Computational Courts, however there are practical challenges to using these solutions today [7]. They are at various stages of concept to production readiness, there are many transcoding algorithms, which are computationally complex and not necessarily deterministic depending on parameters, and verifying these algorithms on chain may be prohibitively expensive or infeasible. Livepeer will contribute to the active research in these areas, and find the best solution that applies to the specific problem of proof of transcoding with a limited set of protocol enabled operations.
 
 #### Network Efficiency and Avoiding Useless Work
 
@@ -171,7 +171,7 @@ In an ideal world, the Livepeer Protocol would use evidence of every single tran
 
 ## Use Cases
 
-The Livepeer project is concerned with decentralizing one-to-many live video broadcast (multicast). This is the **truest** form of media distribution, as it allows a broadcaster to connect directly with their audience in a first-hand manner, free from alterations, after-the-fact interpretation, and spin. Existing centralized solutions can suffer from censorship, third party control over user data/relationship/monetization, and inefficient cost structures around payment for the service. Here are some of the logical use cases for applications and services to be built on top of Livepeer.
+The Livepeer project is concerned with decentralizing one-to-many live video broadcast (multicast). This is the **truest** form of media distribution, as it allows a broadcaster to connect directly with their audience in a first-hand manner, free from alterations, after-the-fact interpretation, and spin. **It gives everyone a platform to have a voice.** Existing centralized solutions can suffer from censorship, third party control over user data/relationship/monetization, and inefficient cost structures around payment for the service. Here are some of the logical use cases for applications and services to be built on top of Livepeer.
 
 ### Pay-As-You-Go Content Consumption
 
@@ -183,7 +183,7 @@ One of the challenges of building consumer video services today is scaling infra
 
 ### Uncensorable Live Journalism
 
-Current platforms such as Twitter and Facebook provide amazing live video solutions for reaching a large audience, but they're also the first to get blocked or censored in a variety of political conflict situations. Use of a decentralized network such as Livepeer would render it nearly impossible to prevent the word from getting out as to what is really going on _on the ground_ in realtime.
+Current platforms such as Twitter and Facebook provide amazing live video solutions for reaching a large audience, but they're also the first to [get blocked or censored in a variety of political conflict situations](http://fortune.com/2016/07/15/turkey-facebook-twitter-youtube-military-coup/). Use of a decentralized network such as Livepeer would render it nearly impossible to prevent the word from getting out as to what is really going on _on the ground_ in realtime.
 
 ### Video Enabled DApps
 
@@ -199,6 +199,8 @@ In conclusion, in the short term the Livepeer Project enables decentralized live
 2. <http://m.sportsbusinessdaily.com/Daily/Issues/2016/02/19/Media/MLBAM-OTT.aspx>
 3. Fat Protocols - Joel Monegro - USV Blog - <http://www.usv.com/blog/fat-protocols>
 4. Crypto Tokens and the Coming Age of Protocol Innovation - Albert Wenger - <http://continuations.com/post/148098927445/crypto-tokens-and-the-coming-age-of-protocol>
-5. Truebit - Christian Reitweisner - <https://medium.com/@chriseth/truebit-c8b6a129d580#.r19rtw81c>
-6. swap, swear and swindle, incentive system for swarm - viktor trón, aron fischer, dániel a. nagy, zsolt felföldi, nick johnson - <http://swarm-gateways.net/bzz:/theswarm.eth/ethersphere/orange-papers/1/sw%5E3.pdf>
-7. Kademlia: A Peer-to-peer Information System Based On The XOR Metric - Petar Maymounkov and David Mazieres <https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf>
+5. The Case For SectorCoins - Eric Tang - <https://medium.com/@ericxtang/case-for-sectorcoins-b70a7c820c2d#.7892n4a57>
+6. Delegated Proof-of-Stake Consensus - Daniel Larimer - <https://bitshares.org/technology/delegated-proof-of-stake-consensus/>
+7. Truebit - Christian Reitweisner - <https://medium.com/@chriseth/truebit-c8b6a129d580#.r19rtw81c>
+8. swap, swear and swindle, incentive system for swarm - viktor trón, aron fischer, dániel a. nagy, zsolt felföldi, nick johnson - <http://swarm-gateways.net/bzz:/theswarm.eth/ethersphere/orange-papers/1/sw%5E3.pdf>
+9. Kademlia: A Peer-to-peer Information System Based On The XOR Metric - Petar Maymounkov and David Mazieres <https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf>
