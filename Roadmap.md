@@ -37,6 +37,7 @@ The Livepeer project is very early, and as such, the full scope of what needs to
 - [ ] Other features
   - [ ] Thumbnail generation
   - [ ] Closed captioning
+  - [ ] Stream caching / playback
   - [ ] DVR
   - [ ] Stream splicing
   - [ ] Advertising support
