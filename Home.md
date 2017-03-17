@@ -32,3 +32,4 @@ The Livepeer community can be found at:
 * [Gitter Chat](http://gitter.im/livepeer/Lobby)
 * [Github](https://github.com/livepeer)
 * [Forum](http://forum.livepeer.org)
+* [Twitter](http://twitter.com/livepeerorg)
