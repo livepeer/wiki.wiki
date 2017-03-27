@@ -67,7 +67,7 @@ When a node publishes a stream into the network, they can assume that the stream
 
 Nodes will manage their own peer groups following a Kademlia style protocol [9]. Nodes will test their peers for latency and throughput capacity to ensure that streams can be relayed through the network with minimal delay. When a stream is requested from a node who currently isn’t yet consuming it, they will either pass on the request to a node who is already consuming it and has relay capacity, or they will become a relay node themselves, consuming the stream in order to pass it on profitably to subsequent requesters. The protocol will dictate the routing procedure to follow for requesting a stream from the proper node and routing transcoding and verification jobs to the proper nodes.
 
-<img src="https://dl.dropboxusercontent.com/u/21521/livepeer/networkviz.png" width=500 alt="Livepeer Network Visualization">  
+<img src="https://raw.githubusercontent.com/livepeer/wiki/master/images/networkviz.png" width=500 alt="Livepeer Network Visualization">  
 *A network with one broadcaster, four nodes consuming the stream, and two nodes relaying the stream without consuming it.*
 
 ## Livepeer Token
