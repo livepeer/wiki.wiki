@@ -13,7 +13,19 @@ The Livepeer project is very early, and as such, the full scope of what needs to
 ## Project Specific Roadmaps
 
 ### Livepeer Protocol
-- [ ] Whitepaper. Rest to follow.
+- [x] Whitepaper
+- [ ] Livepeer Smart Contracts
+  - [ ] LPT
+  - [ ] Deposits, Bonding, Delegation
+  - [ ] Transcoding Rounds
+  - [ ] Reward
+  - [ ] Slashing Conditions
+  - [ ] Verification
+  - [ ] Governance
+- [ ] Truebit
+  - [ ] Lanai based transcoding
+  - [ ] Custom verification game?
+  - [ ] Livepeer/Truebit interface
 
 ### Livepeer Media Server
 
@@ -49,7 +61,7 @@ The Livepeer project is very early, and as such, the full scope of what needs to
 ### Livepeer Token
 
 - [ ] Smart contract implementation
-- [ ] Testnet deployment
+- [ ] Testnet deployment (TestLPT)
 - [ ] Peer review
 - [ ] Bug bounty
 - [ ] Crowd distribution
@@ -66,6 +78,7 @@ The Livepeer project is very early, and as such, the full scope of what needs to
   - [ ] Android light client implementation
     - [ ] Embedding Livepeer video into an Android app
     - [ ] Broadcast from Android app
+  - [ ] Transcoding management daemon
 - [ ] Toynet
   - [x] Bootnodes deployed
   - [x] Visualization server deployed
@@ -75,8 +88,7 @@ The Livepeer project is very early, and as such, the full scope of what needs to
 - [ ] Testnet
   - [ ] Protocol token in use and exchanged for content distribution
   - [ ] Incentives for transcoding
-  - [ ] Verifier role filled via delegation
-  - [ ] Verification performed
+  - [ ] Transcoder role filled via delegation
   - [ ] Experimental market based pricing for transcoding
 - [ ] Mainnet...
 
@@ -88,6 +100,7 @@ As infrastructure, Livepeer is focused more on the protocol layer than the clien
   - [ ] Broadcast via web cam
   - [ ] Consume via web browser interface
   - [ ] Livepeer.js client library for web interoperability with a local Livepeer node.
+  - [ ] Delegation interface.
 - [ ] iOS client
   - [ ] Broadcast via iOS app
   - [ ] Share out link to consume via web or mobile browser
