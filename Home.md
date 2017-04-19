@@ -18,11 +18,18 @@ Following the proof of concept, the project will work towards implementing the f
 The following components are instrumental parts of the Livepeer vision.
 
 1. [Livepeer Media Server (LPMS)](Livepeer-Media-Server)
-2. Livepeer Token (LPT)
+2. [Livepeer Token (LPT)](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md#livepeer-token)
 3. Livepeer Network (LPN)
-4. Livepeer Protocol (LPP)
+4. [Livepeer Protocol (LPP)](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md)
 
-A coming whitepaper will describe the Livepeer protocol in detail, including how the above components play into the ecosystem. The [Project Overview](Project-Overview) is a great starting point.
+The [Project Overview](Project-Overview) is a great starting point
+that gives a high level overview and the business case for the
+project.
+
+The
+[Livepeer Whitepaper](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md)
+provides the technical details of the protocol, along with the
+security and economic incentives.
 
 ## Community
 
