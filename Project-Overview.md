@@ -78,7 +78,7 @@ Nodes will manage their own peer groups following a Kademlia style protocol [9].
 The Livepeer Token will be a protocol token that serves the following purposes:
 
 - It serves as the fuel for broadcasting live video through the Livepeer network.
-- It serves as a staking mechanism in a delegated proof of stake system, in which verifiers are elected to participate in a protocol to govern the distribution of new Livepeer token. The token is necessary in order to secure the distribution against a number of attacks. More below in the protocol section.
+- It serves as a staking mechanism in a delegated proof of stake system, in which validators are selected to participate in a protocol to transcode video and govern the distribution of new Livepeer token. The token is necessary in order to secure the distribution against a number of attacks. More below in the protocol section.
 - It is a unit of account that is specific to the Livepeer ecosystem, which forms the basis of a SectorCoin concept, applicable to additional functionality to be introduced in the future [5]. Services such as DVR, closed captioning, analytics can all plug into the Livepeer ecosystem using the Livepeer token as a transfer of value.
 
 The ledger of token balances and double spend prevention will be provided and secured by the underlying blockchain consensus mechanism. This will be an inflationary token in which new token is issued to nodes who run the Livepeer Media Server and perform transcoding, in proportion to the amount of work that they contributed to the network. The incentive of earning token will offset a portion of the fee that would otherwise have to be charged to the broadcaster in order to perform transcoding.
@@ -96,7 +96,7 @@ Assuming competition amongst nodes to win broadcasting business and token reward
 
 ## Livepeer Protocol
 
-The Livepeer Protocol specification will lay out the various roles in the Livepeer Network, the various transactions types supported, the cryptoeconomic security measures in place to prevent collusion, and the token distribution mechanics. Look for a detailed whitepaper to be released prior to widescale token distribution and live network deployment. As a high level summary, the Livepeer protocol will operate as follows.
+The Livepeer Protocol specification will lay out the various roles in the Livepeer Network, the various transactions types supported, the cryptoeconomic security measures in place to prevent collusion, and the token distribution mechanics. The [Livepeer Whitepaper](https://github.com/livepeer/wiki/WHITEPAPER.md) provides all the technical details of the protocol and its incentives. As a high level summary, the Livepeer protocol will operate as follows.
 
 ### Roles
 
@@ -104,52 +104,49 @@ The Livepeer Protocol specification will lay out the various roles in the Livepe
 
 **Broadcaster** - the node who is publishing a stream. They pay the network for transcoding services.
 
-**Transcoder** - a node who is currently transcoding a stream into a newly formatted stream. They get paid for this service by the broadcaster, and earn newly minted token.
+**Transcoder** - a node who is currently transcoding a stream into a newly formatted stream. They get paid for this service by the broadcaster, and earn newly minted token. Transcoder is a special role that is delegated towards by other nodes. They not only transcode video, but also participate in the security protocol of verifying work and distributing new token. More below.
 
 **Consumer** - a node who is consuming an output stream to watch the video or to serve it over a gateway to additional users outside of the protocol. They pay to consume the stream.
 
 **Relay node** - a node who is merely passing on video without the intent of watching or serving it itself. It pays to get the video, but gets paid to pass on the video, so it is profitable as long as it is serving multiple nodes.
 
-**Verifier** - a node who verifies the output of the work that a transcoder has performed, to ensure that they didn’t cheat and output useless data. This is an important input into the token minting smart contract that governs token distribution in the protocol.
-
 ### Flow of value
 
-As described in the roles above, the value in the network will flow from the broadcaster to the transcoding nodes as payment for their services. The price that a transcoding node charges for a given transcoding configuration, will be advertised via the transcoding node, and the broadcaster can accept or reject this charge. Value also flows from the consumer to the various nodes who relay or transcode the stream, as content is paid for as it is requested. Although paying for content may seem antithetical to the end user, this is equivalent to someone paying the cost of the CDN/bandwidth in a centralized network. In a truly decentralized use case the user is happy to do this from the perspective of not relying on a central company, but in reality for mass market use cases, a service or product will sit between the actual end user and the network to abstract away the cost of the request.
+As described in the roles above, the value in the network will flow from the broadcaster to the transcoding nodes as payment for their services. The price that a transcoding node charges for a given transcoding configuration, will be advertised via the transcoding node, and the broadcaster can set the price they are willing to pay. Value also flows from the consumer to the various nodes who relay or transcode the stream, as content is paid for as it is requested. Although paying for content may seem antithetical to the end user, this is equivalent to someone paying the cost of the CDN/bandwidth in a centralized network. In a truly decentralized use case the user is happy to do this from the perspective of not relying on a central company, but in reality for mass market use cases, a service or product will sit between the actual end user and the network to abstract away the cost of the request.
 
 ### Newly minted token
 
-Token will be minted by the protocol on a predictable schedule, beginning with a fixed inflation rate, and diminishing on a known schedule, until it hits a minimum inflation rate, at which point it will remain constant. Token will be distributed to transcoding nodes in proportion to the amount of work that they performed in transcoding streams. Token will also be distributed to verifiers, and to nodes who stake token to participate in the verifier election process.
+Token will be minted by the protocol on a predictable schedule, beginning with a fixed inflation rate, and diminishing as a percent of the total float of the token over time. Token will be distributed to transcoding nodes in proportion to the amount of work that they performed in transcoding streams, as well as to nodes who delegated their stake towards transcoding nodes who behaved correctly in proportion to their stake.
 
 ### Consensus
 
-There are two levels of consensus in the Livepeer Protocol. The first, the state of the current ledger of the Livepeer Token balances, and validation of all transactions which transfer token from one account to another, is provided via the consensus algorithm in the underlying blockchain that the Livepeer token is issued on. As a  token issued on an existing blockchain, balances and transactions will benefit from the same level of security as the blockchain's native token itself, secured by the hash power of the mining operations or underlying proof of stake algorithm.
+There are two levels of consensus in the Livepeer Protocol. The first, the state of the current ledger of the Livepeer Token balances, and validation of all transactions which transfer token from one account to another, is provided via the consensus algorithm in the underlying blockchain that the Livepeer token is issued on. As a token issued on an existing blockchain, balances and transactions will benefit from the same level of security as the blockchain's native token itself, secured by the hash power of the mining operations or underlying proof of stake algorithm.
 
-The second level of consensus is unique to the Livepeer protocol, and will govern how the newly minted Livepeer Token is distributed in proportion to the amount of work that nodes in the network performed in order to transcode and verify live streams. This will operate on a delegated proof of stake consensus algorithm (DPOS) [6]. Verifiers (witnesses) will be elected to play a special role in the network consisting of two responsibilities:
+The second level of consensus is unique to the Livepeer protocol, and will govern how the newly minted Livepeer Token is distributed in proportion to the amount of work that nodes in the network performed in order to transcode and verify live streams. This will operate on a delegated proof of stake consensus algorithm (DPOS) [6]. Transcoders will be elected to play a special role in the network consisting of two responsibilities:
 
-1. Verifying that the work done by a transcoding node was done correctly.
+1. Run highly efficient and reliable hardware and networking setups to fulfill the demand for transcoding on the network.
 2. Including proof of proper transcoding transactions on chain, which the protocol will use as input to determine the allocation of newly minted Livepeer Token.
 
-Essentially, verifiers will play an analogous role to block producers. They will earn a portion of the block reward for playing this role, and will be incentivized to act honestly, lest they lose the valuable position of holding this role.
+Essentially, transcoders will play an analogous role to block producers. They will earn a portion of the block reward for playing this role, and will be incentivized to act honestly, lest they lose the valuable position of holding this role.
 
-### Verifier selection
+### Transcoder selection
 
-Nodes will optionally stake their existing Livepeer token in order to elect a fixed number of verifiers, who will be expected to be running efficient hardware setups in order to perform the role of verification of transcoding jobs performed on the network. Protocol determined network params will determine the number of verifiers, the number of verifications that must be performed on each stream, and the routing procedure to randomly route verification jobs for streams to the verifiers in an even distribution. In return for staking token in order to participate in the election process, nodes will receive interest on their staked amount as a parameter determined by the network. Verifiers will also receive a portion of the block reward in exchange for performing verifications.
+Nodes will optionally stake their existing Livepeer token in order to elect a fixed number of transcoders, who will be expected to be running efficient hardware setups in order to perform the role of transcoding and verificaiton of work performed on the network. Protocol determined network params will determine the number of transcoders, the number of verifications that must be performed on each stream, and the routing procedure to randomly route jobs to transcoders in a distribution relative to delegated stake. In return for staking token in order to participate in the election process, nodes will receive a portion of newly minted token and broadcasting fees.
 
-The protocol will also determine the appropriate time periods required for staking, for withdrawing stake, and for casting and changing votes for verifiers. These tunable parameters will move to ensure that the network operates in a game theoretically secure manner that also keeps up with the demand for transcoding verifications across the network.
+The protocol will also determine the appropriate time periods required for staking, for withdrawing stake, and for casting and changing delegation amounts for transcoders. These tunable parameters will move to ensure that the network operates in a game theoretically secure manner that also keeps up with the demand for transcoding verifications across the network.
 
 ### Verification procedure
 
-The protocol will route verification requests from the broadcaster to the correct verifier. The verifier will observe randomly (protocol-determined) portions of the broadcast stream, either in real time or as temporarily stored on a decentralized storage network. It will similarly observe the same portions of the output stream, and perform the minimal amount of transcoding necessary in order to verify the output. It will submit signed proofs of the origin stream, transcoded stream, and verification process to the protocol, so that the protocol can correctly validate the process and include the transcoding node's work in the block reward calculation. In the case of a failed verification, the nodes can participate in a litigation procedure (see [further research](#further-protocol-research) section), in which they can prove whether the work was in fact done, or not done correctly, and potentially lose a deposit stake as part of the resolution process [8]. (See upcoming whitepaper for technical details of this process).
+Verification of transcoding work will be accomplished using scalable extensions to the Truebit protocol. See [the whitepaper](https://github.com/livepeer/wiki/WHITEPAPER.md). Transcoders will be responsible for claiming the work that they did on chain, and they'll be forced to pass verification of random segments of work in order to earn their fees and portion of block reward.
 
 ### Incentives
 
 The goal of the above high level description is to provide the following incentives:
 
 - Transcoding nodes want to transcode so that they can receive newly minted token.
-- Transcoding nodes don’t want to cheat at transcoding, because they will be caught and lose a deposit of larger than they can gain by cheating.
-- Verification nodes want to do a good job verifying so that they can continue to hold the valuable role of verifier, which pays a nice block reward. If they cheat or do a poor job, which will be transparent on the blockchain, they will be elected out and lose this role.
-- Nodes want to stake their token in order to earn interest on it.
-- Nodes want to vote for properly acting verifiers because it ensures the efficient performance of the protocol, therefore increasing demand for the token.
+- Transcoding nodes don’t want to cheat at transcoding, because they will be caught and get their stake slashed by a higher amount than they can expect to gain by cheating.
+- Nodes want to stake their token in order to earn fees and block rewards in proportion to their stake.
+- Nodes want to vote for properly acting transcoders because it ensures the efficient performance of the protocol, therefore increasing demand for the token.
 - Nodes want to relay video because they earn token if they are serving the same content to multiple users, and it adds scale to the network which increases the utility of the network and potential demand for the token.
 
 ### Further Protocol Research
@@ -166,11 +163,11 @@ Computation verification can be summarized by "ensure that the transcoding node 
 
 #### Network Efficiency and Avoiding Useless Work
 
-Whereas (debatable) useless work in Bitcoin or Ethereum occurs when miners broadcast empty blocks with no transactions included, useless work in the Livepeer network would consist of nodes broadcasting empty or useless video that no one wants to consume. Why would they do this? If nodes must transcode and distribute video in order to earn a portion of newly minted token rewards, then incentives could exist for people to control the peer arrangement in the network, and broadcast useless video to do useless work to earn outsized portion of token. The network and protocol will attempt to defend against this using randomized assignment of transcoding jobs and validator roles, and ultimately, economics in the network will incentivize people to participate in a way that maximizes their own outcome without sacrificing the network as a whole. However further research will be conducted at techniques to mitigate this challenge, at the protocol and implementation level.
+Whereas (debatable) useless work in Bitcoin or Ethereum occurs when miners broadcast empty blocks with no transactions included, useless work in the Livepeer network would consist of nodes broadcasting empty or useless video that no one wants to consume. Why would they do this? If nodes must transcode and distribute video in order to earn a portion of newly minted token rewards, then incentives could exist for people to control the peer arrangement in the network, and broadcast useless video to do useless work to earn outsized portion of token. The network and protocol defend against this using a DPOS and token distribution scheme, along with randomized job assignment, which makes it more economically efficient to simply stake one's token towards a properly behaving node, then to attempt to self deal and split fees with other delegators. However further research will be conducted at techniques to mitigate this challenge, at the protocol and implementation level.
 
 #### On-Chain Scalability
 
-In an ideal world, the Livepeer Protocol would use evidence of every single transcoding job in order to compute the distribution of the newly minted token. Unfortunately, recording a transaction to include all of this data on chain would be both expensive, and not supported capacity wise by existing blockchain platforms. The Livepeer Protocol attempts to account for this by using random assignment of verifiers, and random inclusion of transcoding evidence on chain, in order to fairly distribute the token in proportion to the amount of work done. However, as the network scales to support more concurrent streams, and more nodes playing the role of transcoder, there are weaknesses with this approach including lower probability of inclusion for nodes with less transcoding power, and more incentives to attempt to avoid unrewarded work for nodes with the ability to precompute or determine whether or not work is likely to be included. The more evidence that can be included on chain the better, and an active area of research within Livepeer will be on chain scalability to efficiently include more transactions and more data per transaction without increasing the cost to the network.
+In an ideal world, the Livepeer Protocol would use evidence of every single transcoding job in order to compute the distribution of the newly minted token. Unfortunately, recording a transaction to include all of this data on chain would be both expensive, and not supported capacity wise by existing blockchain platforms. The Livepeer Protocol attempts to account for this by using random assignment of transcodersm and random inclusion of transcoding evidence on chain, in order to fairly distribute the token in proportion to the amount of work done and stake bonded. However, as the network scales to support more concurrent streams, and more nodes playing the role of transcoder, there are weaknesses with this approach including lower probability of inclusion for nodes with less transcoding power, and more incentives to attempt to avoid unrewarded work for nodes with the ability to precompute or determine whether or not work is likely to be included. The more evidence that can be included on chain the better, and an active area of research within Livepeer will be on chain scalability to efficiently include more transactions and more data per transaction without increasing the cost to the network.
 
 ## Use Cases
 
