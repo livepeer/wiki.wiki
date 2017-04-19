@@ -1,8 +1,10 @@
 # Livepeer Project Overview
 
-## Abstract
+## Overview
 
 The Livepeer project aims to deliver a live video streaming network protocol that is fully decentralized, highly scalable, crypto token incentivized, and results in a solution which is cheaper to an app developer or broadcaster than using traditional centralized live video solutions. In this document we present the core components of the Livepeer project: Livepeer Media Server, Livepeer Network, Livepeer Token, and Livepeer Protocol, and describe their role in creating a cryptoeconomically secure platform for live video broadcast.
+
+For the technical details, security, and economic incentives of the Livepeer Protocol, please review [The Whitepaper](https://github.com/livepeer/wiki/WHITEPAPER.md).
 
 ## Table of Contents
 
