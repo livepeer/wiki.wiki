@@ -33,11 +33,10 @@ are the major release milestones for the project.
 
 - [ ] Input Sources
   - [x] Input over RTMP
-  - [ ] Input over HLS
 - [ ] Output Formats
   - [x] Output over RTMP
   - [x] Output over FLV
-  - [ ] Output over HLS
+  - [x] Output over HLS
   - [ ] Output over MPEG-DASH
 - [ ] Supported Codecs
   - [x] H264
@@ -58,7 +57,10 @@ are the major release milestones for the project.
   - [ ] Analytics
 - [ ] Extensibility
   - [ ] Frame by frame processing and computation
-
+- [ ] User interface
+  - [ ] Desktop app
+  - [ ] iOS app
+  - [ ] Android app
 
 ### Livepeer Token
 

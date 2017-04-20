@@ -18,6 +18,8 @@ LPMS is a work in progress, but it is currently built on top of the following op
 
 * [FFMPEG](https://ffmpeg.org/) - Flexible utility for converting audio and video files into different encodings and packaging formats.
 * [Joy4](https://github.com/nareix/joy4) - Go media server project with RTMP implementation.
-* [SRS](https://github.com/ossrs/srs) - C++ media server project with HLS support.
 
 LPMS is developed in Go and is an open project always looking for contributors. It is currently being spiked as part of the [livepeer node](https://github.com/livepeer/go-livepeer) proof of concept, but will be extracted out into its own project shortly.
+
+## Get Started
+Visit the [repo](https://github.com/livepeer/lpms) for a guide to get started with LPMS 
