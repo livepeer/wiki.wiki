@@ -1,0 +1,1 @@
+[Livepeer Whitepaper](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md)
