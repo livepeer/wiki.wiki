@@ -13,7 +13,7 @@ Like many stake based protocols, these governance mechanisms take inspiration fr
 
 ## Protocol Parameters
 
-There are a [number of parameters](https://github.com/livepeer/wiki/WHITEPAPER.md#livepeer-protocol-parameter-reference) within the Livepeer protocol. Setting some of these values, such as `RoundLength`, `CompetitivenessTolerance`, or `UnbondingPeriod` via simulation, assumptions, or common sense is a start, but it likely won't result in the most economically efficient setup possible for Livepeer. Rather than fixing these parameters permanently, or causing them to be moved by contentious hard forks, we propose that some of the parameters be moveable via the governance protocol.
+There are a [number of parameters](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md#livepeer-protocol-parameter-reference) within the Livepeer protocol. Setting some of these values, such as `RoundLength`, `CompetitivenessTolerance`, or `UnbondingPeriod` via simulation, assumptions, or common sense is a start, but it likely won't result in the most economically efficient setup possible for Livepeer. Rather than fixing these parameters permanently, or causing them to be moved by contentious hard forks, we propose that some of the parameters be moveable via the governance protocol.
 
 Any bonded node can make a proposal to move a parameter's value (and pay the subsequent proposal fee). Active transcoders are required to vote on the proposal within a given timeframe, lest they get slashed for not voting. By default transcoder's votes carry the full weight of their delegated stake, however bonded nodes can change their own vote, taking their stake with them if they wish. A significant majority (2/3rds) are required to activate the change proposed.
 

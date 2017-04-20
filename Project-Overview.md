@@ -4,7 +4,7 @@
 
 The Livepeer project aims to deliver a live video streaming network protocol that is fully decentralized, highly scalable, crypto token incentivized, and results in a solution which is cheaper to an app developer or broadcaster than using traditional centralized live video solutions. In this document we present the core components of the Livepeer project: Livepeer Media Server, Livepeer Network, Livepeer Token, and Livepeer Protocol, and describe their role in creating a cryptoeconomically secure platform for live video broadcast.
 
-For the technical details, security, and economic incentives of the Livepeer Protocol, please review [The Whitepaper](https://github.com/livepeer/wiki/WHITEPAPER.md).
+For the technical details, security, and economic incentives of the Livepeer Protocol, please review [The Whitepaper](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md).
 
 ## Table of Contents
 
@@ -96,7 +96,7 @@ Assuming competition amongst nodes to win broadcasting business and token reward
 
 ## Livepeer Protocol
 
-The Livepeer Protocol specification will lay out the various roles in the Livepeer Network, the various transactions types supported, the cryptoeconomic security measures in place to prevent collusion, and the token distribution mechanics. The [Livepeer Whitepaper](https://github.com/livepeer/wiki/WHITEPAPER.md) provides all the technical details of the protocol and its incentives. As a high level summary, the Livepeer protocol will operate as follows.
+The Livepeer Protocol specification will lay out the various roles in the Livepeer Network, the various transactions types supported, the cryptoeconomic security measures in place to prevent collusion, and the token distribution mechanics. The [Livepeer Whitepaper](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md) provides all the technical details of the protocol and its incentives. As a high level summary, the Livepeer protocol will operate as follows.
 
 ### Roles
 
@@ -137,7 +137,7 @@ The protocol will also determine the appropriate time periods required for staki
 
 ### Verification procedure
 
-Verification of transcoding work will be accomplished using scalable extensions to the Truebit protocol. See [the whitepaper](https://github.com/livepeer/wiki/WHITEPAPER.md). Transcoders will be responsible for claiming the work that they did on chain, and they'll be forced to pass verification of random segments of work in order to earn their fees and portion of block reward.
+Verification of transcoding work will be accomplished using scalable extensions to the Truebit protocol. See [the whitepaper](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md). Transcoders will be responsible for claiming the work that they did on chain, and they'll be forced to pass verification of random segments of work in order to earn their fees and portion of block reward.
 
 ### Incentives
 
