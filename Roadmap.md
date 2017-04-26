@@ -57,10 +57,6 @@ are the major release milestones for the project.
   - [ ] Analytics
 - [ ] Extensibility
   - [ ] Frame by frame processing and computation
-- [ ] User interface
-  - [ ] Desktop app
-  - [ ] iOS app
-  - [ ] Android app
 
 ### Livepeer Token
 
@@ -100,9 +96,10 @@ are the major release milestones for the project.
 
 As infrastructure, Livepeer is focused more on the protocol layer than the client/application layer. Still, it would be useful to the ecosystem if users had an easy to use client to test out sending and consuming a live stream without having to drop down into the protocol level details. This section outlines sample client goals for this purpose.
 
-- [ ] Web based client
+- [ ] Electron client
   - [ ] Broadcast via web cam
-  - [ ] Consume via web browser interface
+  - [ ] Consume via in app web player
+- [ ] Web based client
   - [ ] Livepeer.js client library for web interoperability with a local Livepeer node.
   - [ ] Delegation interface.
 - [ ] iOS client
@@ -114,7 +111,7 @@ As infrastructure, Livepeer is focused more on the protocol layer than the clien
   - [ ] Share out link to consume via web or mobile browser
   - [ ] Bonus points if it deeplinks into the app to consume natively
 - [ ] Desktop client
-  - [ ] OBS-style broadcasting dashboard that runs natively on desktop (TBD)
+  - [ ] OBS-style, pro, broadcasting dashboard that runs natively on desktop (TBD)
 
 
 
