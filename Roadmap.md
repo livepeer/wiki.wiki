@@ -28,6 +28,10 @@ are the major release milestones for the project.
   - [ ] Lanai based transcoding
   - [ ] Custom verification game?
   - [ ] Livepeer/Truebit interface
+- [ ] Video Distribution Protocol
+  - [ ] Spec
+  - [ ] PPSPP?
+  - [ ] Tit-for-tat bandwidth accounting
 
 ### Livepeer Media Server
 
@@ -38,11 +42,13 @@ are the major release milestones for the project.
   - [x] Output over FLV
   - [x] Output over HLS
   - [ ] Output over MPEG-DASH
+  - [ ] Adaptive bitrate support over HLS
+- [ ] Transrating
 - [ ] Supported Codecs
   - [x] H264
   - [ ] VP8
   - [ ] VP9
-  - [ ] Multiple bitrates via configuration
+  - [ ] ...
 - [ ] Audio
   - [x] AAC
   - [ ] MP3
