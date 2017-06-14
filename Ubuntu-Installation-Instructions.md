@@ -10,7 +10,7 @@ Install golang:
  - set the GOROOT to /usr/lib/go since thats where they were installed.
 
 Copy the livepeer code.
- - if it were a public git repo with the correct package name then we could just run `go get github.com/livepeer/livepeer`, but since it’s not I scp’ed a tar of the code to the server
+ - if it were a public git repo with the correct package name then we could just run `go get github.com/livepeer/go-livepeer/cmd/livepeer`, but since it’s not I scp’ed a tar of the code to the server
 
 Ran into memory issues on a micro install compiling livepeer. Followed these instructions to add 1GB of swap space
 https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
