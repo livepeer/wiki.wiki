@@ -3,14 +3,15 @@ Used the Ubuntu t2.micro quick start template on AWS (1GB Ram only).
 SSH’ed in. 
 
 Install ffmpeg:
+ - try `sudo apt-get update && sudo apt-get install ffmpeg`. If you have trouble, check the link on the next line.
  - followed these instructions: https://trac.ffmpeg.org/wiki/CompilationGuide/Ubuntu
 
 Install golang:
  - followed these instructions: https://github.com/golang/go/wiki/Ubuntu
  - set the GOROOT to /usr/lib/go since thats where they were installed.
 
-Copy the livepeer code.
- - if it were a public git repo with the correct package name then we could just run `go get github.com/livepeer/go-livepeer/cmd/livepeer`, but since it’s not I scp’ed a tar of the code to the server
+Install Livepeer.
+ - run `go get github.com/livepeer/go-livepeer/cmd/livepeer`
 
 Ran into memory issues on a micro install compiling livepeer. Followed these instructions to add 1GB of swap space
 https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
