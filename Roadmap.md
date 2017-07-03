@@ -24,13 +24,14 @@ are the major release milestones for the project.
   - [ ] Slashing Conditions
   - [ ] Verification
   - [ ] Governance
-- [ ] Truebit
-  - [ ] Lanai based transcoding
+- [ ] Verification / Truebit
+  - [ ] ~Lanai based transcoding (Possibly moving to new architecture)~
   - [ ] Custom verification game?
   - [ ] Livepeer/Truebit interface
 - [ ] Video Distribution Protocol
   - [ ] Spec
-  - [ ] PPSPP?
+  - [x] Baseline (push-based) delivery
+  - [ ] PPSPP
   - [ ] Tit-for-tat bandwidth accounting
 
 ### Livepeer Media Server
@@ -43,12 +44,13 @@ are the major release milestones for the project.
   - [x] Output over HLS
   - [ ] Output over MPEG-DASH
   - [ ] Adaptive bitrate support over HLS
-- [ ] Transrating
-- [ ] Supported Codecs
+- [x] Transrating
+- [ ] AVC Codec Support
   - [x] H264
   - [ ] VP8
   - [ ] VP9
   - [ ] ...
+- [ ] SVC Codec Support
 - [ ] Audio
   - [x] AAC
   - [ ] MP3
@@ -76,7 +78,7 @@ are the major release milestones for the project.
 ### Livepeer Network
 
 - [ ] Nodes
-  - [ ] Golang node implementation
+  - [x] Golang node implementation
   - [ ] OS X light client implementation (SDK)
     - [ ] Embedding Livepeer video into an iOS app
     - [ ] Broadcast from iOS app
