@@ -1,28 +1,29 @@
 # Milestones
 
 The Livepeer project is very early, and as such, the full scope of
-what needs to be accomplished is still being designed. For now, these
-are the major release milestones for the project.
+what needs to be accomplished is still being designed. You can [read about the philosophical phases of the Livepeer roadmap here](https://medium.com/livepeer-blog/livepeer-network-phases-b196ab42264b).
 
 | Milestone | Description | Target Date |
 |-----------|-------------|-------------|
 | **Proof of concept** | Create a P2P network in which video can be broadcast, consumed, and propagated along at scale. Launch a toynet. | Q1 2017 |
-| **Alpha** | Protocol is designed, and incentives are implemented within the network. LPMS supports adaptive bitrate streaming with RTMP in and HLS out. Launch a testnet. | Q3 2017 | 
-| **Beta** | LPMS supports majority of functionality to support common live streaming use cases and prepare streams to reach every device. Initial token is distributed. Bounties on testnet are complete and protocol is vetted. Governance structures are in place. Go to main net. | |
-| **1.0** | Production ready protocol, incentives, LPMS, and user facing client software to bring Livepeer as a solution to end users (existing broadcasters). | |
-| **2.0** | Extensibility release. Livepeer as a platform. Architecture for protocol extensions in both the LPMS to add additional features and custom filters to video processing, as well as extensions at the ecosystem level, where other Ethereum based services can tap into the Livepeer network at the smart contract interaction level. | |
+| **Snowmelt (Alpha)**  | Protocol is designed, and incentives are implemented within the network. LPMS supports adaptive bitrate streaming with RTMP in and HLS out. Launch a testnet. | Q3 2017 | 
+| **Tributary (Beta)** | LPMS supports majority of functionality to support common live streaming use cases and prepare streams to reach every device. Initial token is distributed. Bounties on testnet are complete and protocol is vetted. Governance structures are in place. Go to main net. | |
+| **Streamflow** | Performance release focusing on peer-to-peer video distribution, WebRTC support to bridge Livepeer into the browser, seeding incentives, and more codecs. | |
+| **Confluence** | Production ready user facing release. Clients for major platforms, privacy and rights managements solutions. Move beyond just developers to traditional broadcasters. | |
+| **Delta** | Full decentralization. Move beyond somewhat trusted verification solutions to Truebit. | | 
+| **Ocean** | Extensibility release. Livepeer as a platform. Architecture for protocol extensions in both the LPMS to add additional features and custom filters to video processing, as well as extensions at the ecosystem level, where other Ethereum based services can tap into the Livepeer network at the smart contract interaction level. | |
 
 ## Project Specific Roadmaps
 
 ### Livepeer Protocol
 - [x] Whitepaper
 - [ ] Livepeer Smart Contracts
-  - [ ] LPT
-  - [ ] Deposits, Bonding, Delegation
-  - [ ] Transcoding Rounds
-  - [ ] Reward
+  - [x] LPT
+  - [x] Deposits, Bonding, Delegation
+  - [x] Transcoding Rounds
+  - [x] Reward
   - [ ] Slashing Conditions
-  - [ ] Verification
+  - [x] Verification
   - [ ] Governance
 - [ ] Verification / Truebit
   - [ ] ~Lanai based transcoding (Possibly moving to new architecture)~
@@ -68,7 +69,7 @@ are the major release milestones for the project.
 
 ### Livepeer Token
 
-- [ ] Smart contract implementation
+- [x] Smart contract implementation
 - [ ] Testnet deployment (TestLPT)
 - [ ] Peer review
 - [ ] Bug bounty
@@ -87,11 +88,11 @@ are the major release milestones for the project.
     - [ ] Embedding Livepeer video into an Android app
     - [ ] Broadcast from Android app
   - [ ] Transcoding management daemon
-- [ ] Toynet
+- [x] Toynet
   - [x] Bootnodes deployed
   - [x] Visualization server deployed
   - [x] p2p network forms and propagates messages and videos
-  - [ ] Basic transcoding operations and multiple outputs per input
+  - [x] Basic transcoding operations and multiple outputs per input
   - [x] Any node can broadcast video and any node can request/consume video
 - [ ] Testnet
   - [ ] Protocol token in use and exchanged for content distribution
@@ -104,9 +105,9 @@ are the major release milestones for the project.
 
 As infrastructure, Livepeer is focused more on the protocol layer than the client/application layer. Still, it would be useful to the ecosystem if users had an easy to use client to test out sending and consuming a live stream without having to drop down into the protocol level details. This section outlines sample client goals for this purpose.
 
-- [ ] Electron client
-  - [ ] Broadcast via web cam
-  - [ ] Consume via in app web player
+- [x] Electron client
+  - [x] Broadcast via web cam
+  - [x] Consume via in app web player
 - [ ] Web based client
   - [ ] Livepeer.js client library for web interoperability with a local Livepeer node.
   - [ ] Delegation interface.
