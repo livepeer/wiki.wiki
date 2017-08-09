@@ -19,7 +19,7 @@ The following components are instrumental parts of the Livepeer vision.
 
 1. [Livepeer Media Server (LPMS)](Livepeer-Media-Server)
 2. [Livepeer Token (LPT)](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md#livepeer-token)
-3. Livepeer Network (LPN)
+3. [Livepeer Network (LPN)](https://github.com/livepeer/wiki/wiki/Livepeer-Network)
 4. [Livepeer Protocol (LPP)](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md)
 
 The [Project Overview](Project-Overview) is a great starting point
