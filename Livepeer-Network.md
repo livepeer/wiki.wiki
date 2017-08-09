@@ -5,7 +5,12 @@ A StreamID is assigned to a video when it's streamed to a Livepeer Node.  At thi
 
 ## Video Processing
 
-A video stream can be processed, and transformed into a new video stream.  Currently Livepeer supports video transcoding into HLS.  This can be used to support Adaptive Bitrate Stream by creating many different variants of the same video, representing different resolutions and bandwidth requirements.
+A video stream can be processed, and transformed into a new video stream.  
+
+#### Transcoding
+Currently Livepeer supports video transcoding into HLS.  This can be used to support Adaptive Bitrate Stream by creating many different variants of the same video, representing different resolutions and bandwidth requirements.
+
+Transcoding is done via [LPMS](https://github.com/livepeer/lpms).  It uses `ffmpeg` under the hood for multimedia handling.
 
 ## Video Delivery
 
