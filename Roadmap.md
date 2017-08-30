@@ -44,7 +44,7 @@ what needs to be accomplished is still being designed. You can [read about the p
   - [x] Output over FLV
   - [x] Output over HLS
   - [ ] Output over MPEG-DASH
-  - [ ] Adaptive bitrate support over HLS
+  - [x] Adaptive bitrate support over HLS
 - [x] Transrating
 - [ ] AVC Codec Support
   - [x] H264
@@ -64,6 +64,8 @@ what needs to be accomplished is still being designed. You can [read about the p
   - [ ] Stream splicing
   - [ ] Advertising support
   - [ ] Analytics
+  - [ ] Timing metadata
+  - [ ] Image Overlay
 - [ ] Extensibility
   - [ ] Frame by frame processing and computation
 
