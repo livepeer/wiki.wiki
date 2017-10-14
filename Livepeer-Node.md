@@ -15,3 +15,13 @@ Each Livepeer node should have an Ethereum account.  Use `-ethAccountAddr` to sp
 
 **RTMP & HTTP**
 Each Livepeer node is also a media server.  It speaks RTMP (input video) and HTTP (HLS-based output video).  You can specify the ports using `-rtmp` and `-http`.
+
+**Deposit**
+Broadcasters need to make a token deposit before they can create a transcode job on chain.  This ensures the transcoder can be paid for the work it does.
+
+**Bonding**
+Token holders can bond to transcoders, and the transcoder's ability to get jobs depends on the amount of bond it gets.
+
+**Software Dependencies**
+Currently the Livepeer node depends on `ffmpeg`.
+
