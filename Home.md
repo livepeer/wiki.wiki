@@ -33,6 +33,8 @@ The
 provides the technical details of the protocol, along with the
 security and economic incentives.
 
+The [Livepeer Node](https://github.com/livepeer/wiki/wiki/Livepeer-Node) page contains some tips about running the Livepeer node.
+
 ## Community
 
 The Livepeer community can be found at:
