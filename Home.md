@@ -35,6 +35,9 @@ security and economic incentives.
 
 The [Livepeer Node](https://github.com/livepeer/wiki/wiki/Livepeer-Node) page contains some tips about running the Livepeer node.
 
+## Development
+Visit the [development page](https://github.com/livepeer/wiki/wiki/development) to see how to get started.  Feel free to jump into the [gitter chat](http://gitter.im/livepeer/Lobby) for questions, or file an [issue](https://github.com/livepeer/go-livepeer/issues).
+
 ## Community
 
 The Livepeer community can be found at:
