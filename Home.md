@@ -9,7 +9,7 @@ The Livepeer Project is aiming to deliver an incentivized solution for decentral
 
 ## Current Status
 
-Livepeer is actively under development. The [development edge](https://github.com/livepeer/livepeer-swarm) is a [spike](https://en.wikipedia.org/wiki/Spike_(software_development)) built on top of Ethereum's DevP2P and Swarm, aimed at creating a P2P network that is capable of broadcasting live video, consuming video, and relaying video amongst intermediate nodes. There is a very limited [toy network](Toynet) running that nodes can join.
+Livepeer is actively under development. The [development edge](https://github.com/livepeer/go-livepeer) is aimed at creating a P2P network that is capable of broadcasting live video, consuming video, and relaying video amongst intermediate nodes. It interacts with the Livepeer Protocol on a private Ethereum blockchain network to include incentives and security. There is also a [Swarm-based backend](https://github.com/livepeer/livepeer-swarm) which is a [spike](https://en.wikipedia.org/wiki/Spike_(software_development)) built on top of Ethereum's DevP2P and Swarm.
 
 There is also a [testnet](http://eth-testnet.livepeer.org/) on a private Ethereum network that anyone can join by running the [go-livepeer](https://github.com/livepeer/go-livepeer) node.
 
@@ -47,3 +47,4 @@ The Livepeer community can be found at:
 * [Github](https://github.com/livepeer)
 * [Forum](http://forum.livepeer.org)
 * [Twitter](http://twitter.com/livepeerorg)
+* [Reddit](http://reddit.com/r/livepeer)
