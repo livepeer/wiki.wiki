@@ -38,6 +38,9 @@ The [Livepeer Node](https://github.com/livepeer/wiki/wiki/Livepeer-Node) page co
 ## Development
 Visit the [development page](https://github.com/livepeer/wiki/wiki/development) to see how to get started.  Feel free to jump into the [gitter chat](http://gitter.im/livepeer/Lobby) for questions, or file an [issue](https://github.com/livepeer/go-livepeer/issues).
 
+## Running A Livepeer Node
+You can run the Livepeer node in a few modes.  Visit the [guide](https://github.com/livepeer/wiki/wiki/Running-a-Livepeer-Node) for more detail.
+
 ## Community
 
 The Livepeer community can be found at:
