@@ -13,7 +13,9 @@ Livepeer is actively under development. The [development edge](https://github.co
 
 There is also a [testnet](http://eth-testnet.livepeer.org/) on a private Ethereum network that anyone can join by running the [go-livepeer](https://github.com/livepeer/go-livepeer) node.
 
-Following the proof of concept, the project will work towards implementing the full protocol and getting to a live test network. For information on development targets and timelines, see our [Roadmap](Roadmap).
+Developers can begin building video-enabled DApps on top of Livepeer. The [developer docs](https://livepeer.readthedocs.io) are a good starting point.
+
+The project is currently live on a test network, and is working towards Ethereum mainnet release. For information on development targets and timelines, see our [Roadmap](Roadmap).
 
 ## Project Information
 
@@ -32,6 +34,8 @@ The
 [Livepeer Whitepaper](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md)
 provides the technical details of the protocol, along with the
 security and economic incentives.
+
+The [Protocol Spec](https://github.com/livepeer/wiki/blob/master/SPEC.md) goes a step forward and lays out the implementation details of the protocol for the purposes of audit and reference implementation guidelines.
 
 The [Livepeer Node](https://github.com/livepeer/wiki/wiki/Livepeer-Node) page contains some tips about running the Livepeer node.
 
