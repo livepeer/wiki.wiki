@@ -17,16 +17,19 @@ what needs to be accomplished is still being designed. You can [read about the p
 
 ### Livepeer Protocol
 - [x] Whitepaper
-- [ ] Livepeer Smart Contracts
+- [x] Livepeer Smart Contracts
   - [x] LPT
   - [x] Deposits, Bonding, Delegation
   - [x] Transcoding Rounds
   - [x] Reward
-  - [ ] Slashing Conditions
+  - [x] Slashing Conditions
   - [x] Verification
   - [ ] Governance
 - [ ] Verification / Truebit
+  - [x] Livepeer verifier
+  - [x] Oraclize verifier
   - [ ] ~Lanai based transcoding (Possibly moving to new architecture)~
+  - [ ] WASM transcoding for the Truebit VM
   - [ ] Custom verification game?
   - [ ] Livepeer/Truebit interface
 - [ ] Video Distribution Protocol
@@ -72,7 +75,7 @@ what needs to be accomplished is still being designed. You can [read about the p
 ### Livepeer Token
 
 - [x] Smart contract implementation
-- [ ] Testnet deployment (TestLPT)
+- [x] Testnet deployment (TestLPT)
 - [ ] Peer review
 - [ ] Bug bounty
 - [ ] Crowd distribution
@@ -89,18 +92,18 @@ what needs to be accomplished is still being designed. You can [read about the p
   - [ ] Android light client implementation
     - [ ] Embedding Livepeer video into an Android app
     - [ ] Broadcast from Android app
-  - [ ] Transcoding management daemon
+  - [x] Transcoding management daemon
 - [x] Toynet
   - [x] Bootnodes deployed
   - [x] Visualization server deployed
   - [x] p2p network forms and propagates messages and videos
   - [x] Basic transcoding operations and multiple outputs per input
   - [x] Any node can broadcast video and any node can request/consume video
-- [ ] Testnet
-  - [ ] Protocol token in use and exchanged for content distribution
-  - [ ] Incentives for transcoding
-  - [ ] Transcoder role filled via delegation
-  - [ ] Experimental market based pricing for transcoding
+- [x] Testnet
+  - [x] Protocol token in use and exchanged for transcoding
+  - [x] Incentives for transcoding
+  - [x] Transcoder role filled via delegation
+  - [x] Experimental market based pricing for transcoding
 - [ ] Mainnet...
 
 ### Client
@@ -111,7 +114,7 @@ As infrastructure, Livepeer is focused more on the protocol layer than the clien
   - [x] Broadcast via web cam
   - [x] Consume via in app web player
 - [ ] Web based client
-  - [ ] Livepeer.js client library for web interoperability with a local Livepeer node.
+  - [x] Livepeer.js client library for web interoperability with a local Livepeer node.
   - [ ] Delegation interface.
 - [ ] iOS client
   - [ ] Broadcast via iOS app
