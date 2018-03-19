@@ -38,7 +38,7 @@ Yes, the Livepeer protocol that defines the security and incentives to get users
 
 ### What is Livepeer token?
 
-Livepeer token is the crypto-token that participants in the Livepeer network are competing to earn. Broadcasters pay Livepeer token in order to broadcast video, and users who contribute their bandwidth and CPU to the network earn token for doing the work.
+Livepeer token is the crypto-token that participants in the Livepeer network are competing to earn. Participants stake Livepeer token in order to have the right to do the transcoding jobs present on the network - or in order to delegate these jobs towards someone else. In return, those who do the work earn the fees that broadcasters pay to use the network. 
 
 ### Is Livepeer up and running?
 
