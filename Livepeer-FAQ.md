@@ -44,11 +44,11 @@ Livepeer token is the crypto-token that participants in the Livepeer network are
 
 The Livepeer Protocol will mint 10,000,000 LPT at genesis on approximately April 1. This initial token balance will be locked inside of smart contracts to be distributed widely to the crowd, team, early supporters, and community in a gradual rollout over the next 18–24 months. 
 
-In order to facilitate your involvement, an initial amount of 270,000 Livepeer Token (LPT) will be distributed to willing network participants immediately prior to network launch. Join Discord: https://discord.gg/RR4kFAh and Newsletter: http://eepurl.com/cRKviT for updates on network launch. 
+In order to facilitate your involvement, an initial amount of 270,000 Livepeer Token (LPT) will be distributed to willing network participants immediately prior to network launch. Join [Discord](https://discord.gg/RR4kFAh):  and [Newsletter](http://eepurl.com/cRKviT) for updates on network launch. 
 
 ### How can Livepeer Token be used? 
 
-The main use of LPT is to stake it. Staking means depositing some token into a smart contract (also called “bonding”), which is locked up for a period of time before it can be withdrawn. This serves as a security deposit which can be penalized or taken away if the user does not act honestly. The work that users who stake have the right to do comes in two forms: 1) running transcoding nodes 2) delegate. Read more: https://forum.livepeer.org/t/what-can-i-use-lpt-for/178
+The main use of LPT is to stake it. Staking means depositing some token into a smart contract (also called “bonding”), which is locked up for a period of time before it can be withdrawn. This serves as a security deposit which can be penalized or taken away if the user does not act honestly. The work that users who stake have the right to do comes in two forms: 1) running transcoding nodes 2) delegate. Read more on [How to Use LPT](https://forum.livepeer.org/t/what-can-i-use-lpt-for/178)
 
 ### Why should I stake my tokens?
 
@@ -57,7 +57,7 @@ Users who do work on the network will earn inflationary LPT that the protocol mi
 ### How do I delegate?
 
 Visit explorer.livepeer.org/transcoders. 
-Here’s more on how to delegate: https://forum.livepeer.org/t/how-to-stake-and-delegate-lpt-in-order-to-participate-in-the-network/177
+Here’s more on how to [delegate](https://forum.livepeer.org/t/how-to-stake-and-delegate-lpt-in-order-to-participate-in-the-network/177)
 
 ### Is Livepeer up and running?
 
@@ -73,6 +73,6 @@ We're focused on the technology and launching a usable network at the moment. Th
 
 ### How can I help?
 
-We need lots of help! The best place to start is to introduce yourself in our [community chat](http://gitter.im/livepeer/Lobby) and state how you're interested in contributing. At the moment many of the most helpful ways to contribute are through development, but we also need community help with product definition, design, translation, and more.
+We need lots of help! The best place to start is to introduce yourself in our [community chat](https://discord.gg/RR4kFAh) and state how you're interested in contributing. At the moment many of the most helpful ways to contribute are through development, but we also need community help with product definition, design, translation, and more.
 
 
