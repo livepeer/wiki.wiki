@@ -40,6 +40,25 @@ Yes, the Livepeer protocol that defines the security and incentives to get users
 
 Livepeer token is the crypto-token that participants in the Livepeer network are competing to earn. Participants stake Livepeer token in order to have the right to do the transcoding jobs present on the network - or in order to delegate these jobs towards someone else. In return, those who do the work earn the fees that broadcasters pay to use the network. 
 
+### How can I get LPT?
+
+The Livepeer Protocol will mint 10,000,000 LPT at genesis on approximately April 1. This initial token balance will be locked inside of smart contracts to be distributed widely to the crowd, team, early supporters, and community in a gradual rollout over the next 18–24 months. 
+
+In order to facilitate your involvement, an initial amount of 270,000 Livepeer Token (LPT) will be distributed to willing network participants immediately prior to network launch. Join Discord: https://discord.gg/RR4kFAh and Newsletter: http://eepurl.com/cRKviT for updates on network launch. 
+
+### How can Livepeer Token be used? 
+
+The main use of LPT is to stake it. Staking means depositing some token into a smart contract (also called “bonding”), which is locked up for a period of time before it can be withdrawn. This serves as a security deposit which can be penalized or taken away if the user does not act honestly. The work that users who stake have the right to do comes in two forms: 1) running transcoding nodes 2) delegate. Read more: https://forum.livepeer.org/t/what-can-i-use-lpt-for/178
+
+### Why should I stake my tokens?
+
+Users who do work on the network will earn inflationary LPT that the protocol mints each round. They will also earn fees that are charged to broadcaster in ETH. For more details on the relationship between fees, inflationary token, delegates, and transcoders, see the details in the Livepeer Whitepaper.
+
+### How do I delegate?
+
+Visit explorer.livepeer.org/transcoders. 
+Here’s more on how to delegate: https://forum.livepeer.org/t/how-to-stake-and-delegate-lpt-in-order-to-participate-in-the-network/177
+
 ### Is Livepeer up and running?
 
 Livepeer is not yet ready for prime-time production use. We do have a [toy network](Toynet) running while we're in development?
