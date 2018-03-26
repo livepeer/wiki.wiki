@@ -40,7 +40,7 @@ The [Protocol Spec](https://github.com/livepeer/wiki/blob/master/SPEC.md) goes a
 The [Livepeer Node](https://github.com/livepeer/wiki/wiki/Livepeer-Node) page contains some tips about running the Livepeer node.
 
 ## Development
-Visit the [development page](https://github.com/livepeer/wiki/wiki/development) to see how to get started.  Feel free to jump into the [gitter chat](http://gitter.im/livepeer/Lobby) for questions, or file an [issue](https://github.com/livepeer/go-livepeer/issues).
+Visit the [development page](https://github.com/livepeer/wiki/wiki/development) to see how to get started.  Feel free to jump into the [Discord chat](https://discord.gg/7wRSUGX) for questions, or file an [issue](https://github.com/livepeer/go-livepeer/issues).
 
 ## Running A Livepeer Node
 You can run the Livepeer node in a few modes.  Visit the [guide](https://github.com/livepeer/wiki/wiki/Running-a-Livepeer-Node) for more detail.
@@ -50,7 +50,7 @@ You can run the Livepeer node in a few modes.  Visit the [guide](https://github.
 The Livepeer community can be found at:
 
 * [livepeer.org](http://livepeer.org)
-* [Gitter Chat](http://gitter.im/livepeer/Lobby)
+* [Discord Chat](https://discord.gg/7wRSUGX)
 * [Github](https://github.com/livepeer)
 * [Forum](http://forum.livepeer.org)
 * [Twitter](http://twitter.com/livepeerorg)
