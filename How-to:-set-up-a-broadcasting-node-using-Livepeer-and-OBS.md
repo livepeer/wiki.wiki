@@ -186,10 +186,10 @@ You are now streaming on Livepeer
 
 - Paste the _ETH Address_ into the _Search_ field, and click "SEARCH"
 
-###### You should see HELLO WORLD on a black screen.
+#### You should see HELLO WORLD on a black screen.
 
 After this, you are free to stream whatever content you want to configure in [OBS](http://obsproject.com).
 
-Personally, I love to add cameras and microphones to [OBS](http://obsproject.com), and broadcast some lovely things at [Livepeer TV](http://www.livepeer.tv).
+Personally, I love to add cameras and microphones to [OBS](http://obsproject.com), and broadcast some lovely things at [Livepeer TV](http://www.livepeer.tv). [For more details, check out this post in Livepeer's forum](https://forum.livepeer.org/t/livestreaming-in-full-hd-stereo-entry-level/182).
 
 You might also want to talk to the community at [OBS Project](http://obsproject.com).
