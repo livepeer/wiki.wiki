@@ -72,6 +72,9 @@ When you see the following message, then the streaming node is running:
 LPMS Server listening on :1935
 ```
 
+
+_Sometimes you will see error messages about transaction gas limit, this is due to an error in the Ethereum node gas estimator on Rinkeby. You can use `-gasLimit 4000000` to hard code the gas amount used per transaction._
+
 #### Configure livepeer
 
 - open another command-line-interface in your _favourite folder_
