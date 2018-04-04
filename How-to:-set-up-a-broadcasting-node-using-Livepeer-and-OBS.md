@@ -130,14 +130,14 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
 
 - deposit ETH into your broadcaster account
 
- - this deposit covers your broadcasting costs
+  - this deposit covers your broadcasting costs
 
- - enter `13` into `livepeer_cli` to select `13. Deposit (ETH)`
+  - enter `13` into `livepeer_cli` to select `13. Deposit (ETH)`
 
- - enter an _amount_ you would like to _**deposit**_, and press return
+  - enter an _amount_ you would like to _**deposit**_, and press return
 
- - This can take _up to 10 minutes_ to arrive, but often happens in seconds, _maybe faster_
- - You can use [Etherscan's Rinkeby Explorer](https://rinkeby.etherscan.io) to view the details of your _ETH Account_.
+  - This can take _up to 10 minutes_ to arrive, but often happens in seconds, _maybe faster_
+  - You can use [Etherscan's Rinkeby Explorer](https://rinkeby.etherscan.io) to view the details of your _ETH Account_.
 
  - There should now be 3 transactions
 
