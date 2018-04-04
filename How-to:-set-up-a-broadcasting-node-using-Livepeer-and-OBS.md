@@ -61,7 +61,6 @@ In order to create a broadcaster node using [Livepeer](http://livepeer.org) and 
   - You will be asked for this _every time_ you start running the node.
   - Enter this _Passphrase_ twice to validate
 
-
 - enter the _Passphrase_ again (!)
 
   - This unlocks the account
@@ -85,35 +84,35 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
 ./livepeer_cli
 ```
 
-- This will display the configuration of the node
-- Also, this provides a richer _menu-based_ command-line-interface to help you to get started
+  - This will display the configuration of the node
+  - Also, this provides a richer _menu-based_ command-line-interface to help you to get started
 
 - get test Ethereum
 
- - this method requires access to an account on [twitter](http://www.twitter.com), [facebook](http://www.facebook.com) or [google+](http://plus.google.com). This is to stop automated trolls from attacking parts of the network.
+  - this method requires access to an account on [twitter](http://www.twitter.com), [facebook](http://www.facebook.com) or [google+](http://plus.google.com). This is to stop automated trolls from attacking parts of the network.
 
- - If you do not have this, you can ask a friend on [Livepeer's Discord channel](https://discord.gg/7wRSUGX) to send you some test ETH
+  - If you do not have this, you can ask a friend on [Livepeer's Discord channel](https://discord.gg/7wRSUGX) to send you some test ETH
 
- - so, you copy the ETH Account from the NODE STATS to your clipboard.
+  - so, you copy the ETH Account from the NODE STATS to your clipboard.
 
      - This is a hexadecimal string starting with 0x, such as `0x0dDB225031cCB58fF42866f82D907F7766899014`
      - *Make a note of this, because you will be using it a lot.*
 
-   - Go to [twitter](http://www.twitter.com), [facebook](http://www.facebook.com) or [google+](http://plus.google.com)
+  - Go to [twitter](http://www.twitter.com), [facebook](http://www.facebook.com) or [google+](http://plus.google.com)
 
     - Twitter is easiest, if you have an account already.
 
-   - create a new *public* post containing the ETH Account in the text of the post
+  - create a new *public* post containing the ETH Account in the text of the post
 
     - For example for [Livepeer TV](https://twitter.com/LivepeerTV/status/974727781836820480)
 
-   - copy the URL for the post to your clipboard
+  - copy the URL for the post to your clipboard
 
-     - For Twitter, select _Copy link to tweet_ on the right hand side of the _tweet_
+    - For Twitter, select _Copy link to tweet_ on the right hand side of the _tweet_
 
-   - open [Rinkeby Faucet](http://faucet.rinkeby.io) in a browser
+  - open [Rinkeby Faucet](http://faucet.rinkeby.io) in a browser
 
-   - paste the _URL_ for the post into the field, and click _**Give me Ether**_
+  - paste the _URL_ for the post into the field, and click _**Give me Ether**_
 
     - This will transfer some test _Ethereum_ into your _ETH Account_
     - This can take up to 10 minutes to arrive, but often happens in seconds, maybe faster
