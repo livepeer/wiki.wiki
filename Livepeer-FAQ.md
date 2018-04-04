@@ -61,11 +61,11 @@ Here’s more on how to [delegate](https://forum.livepeer.org/t/how-to-stake-and
 
 ### Is Livepeer up and running?
 
-Livepeer is not yet ready for prime-time production use. We do have a [toy network](Toynet) running while we're in development?
+Livepeer is not yet ready for prime-time production use. We do have a [toy network](Toynet) running while we're in development
 
 ### When will Livepeer be ready for production use?
 
-It's too soon to say. Our next milestone is to deploy a test network that is useable for video transcoding and distribution in Q3, 2017.
+It's too soon to say. Our next milestone is to launch to main net in Q2 2018
 
 ### How will the Livepeer token be distributed?
 
