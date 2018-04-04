@@ -119,11 +119,11 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
 
 - validate that you have received the _Ethereum_
 
- - open [Etherscan's Rinkeby Explorer](https://rinkeby.etherscan.io) in a browser
+  - open [Etherscan's Rinkeby Explorer](https://rinkeby.etherscan.io) in a browser
 
- - paste the _ETH Account_ into the search bar
+  - paste the _ETH Account_ into the search bar
 
- - view your balance in the _ETH Account_.
+  - view your balance in the _ETH Account_.
 
     - There should now be 1 transaction
     - If you do not have any Ethereum in your account, contact the [Livepeer Team](https://discord.gg/7wRSUGX) and someone there will be happy to help you get some test _Ethereum_.
