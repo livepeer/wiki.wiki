@@ -38,13 +38,15 @@ Yes, the Livepeer protocol that defines the security and incentives to get users
 
 ### What is Livepeer token?
 
-Livepeer token is the crypto-token that participants in the Livepeer network are competing to earn. Participants stake Livepeer token in order to have the right to do the transcoding jobs present on the network - or in order to delegate these jobs towards someone else. In return, those who do the work earn the fees that broadcasters pay to use the network. 
+Broadcasters pay fees in Ethereum's ETH in order to broadcast video on the network. It is the medium of exchange token for using the network.
+
+Livepeer token on the other hand, is the token that is staked by users looking to perform work in the network, and the amount staked routes work towards these users. Participants stake Livepeer token in order to have the right to do the transcoding jobs present on the network - or in order to delegate these jobs towards someone else. In return, those who do the work earn the ETH fees that broadcasters pay to use the network. 
 
 ### How can I get LPT?
 
-The Livepeer Protocol will mint 10,000,000 LPT at genesis on approximately April 1. This initial token balance will be locked inside of smart contracts to be distributed widely to the crowd, team, early supporters, and community in a gradual rollout over the next 18–24 months. 
+The Livepeer Protocol will specify 10,000,000 initial LPT to be created over an approximately 18 month period at genesis. This initial token balance will be generated according to the genesis parameters by the crowd, team, early supporters, and community in a gradual rollout over the next 18–24 months. 
 
-In order to facilitate your involvement, an initial amount of 270,000 Livepeer Token (LPT) will be distributed to willing network participants immediately prior to network launch. Join [Discord](https://discord.gg/RR4kFAh):  and [Newsletter](http://eepurl.com/cRKviT) for updates on network launch. 
+In order to facilitate your involvement, join [Discord](https://discord.gg/RR4kFAh):  and [Newsletter](http://eepurl.com/cRKviT) for updates on network launch. 
 
 ### How can Livepeer Token be used? 
 
@@ -52,7 +54,7 @@ The main use of LPT is to stake it. Staking means depositing some token into a s
 
 ### Why should I stake my tokens?
 
-Users who do work on the network will earn inflationary LPT that the protocol mints each round. They will also earn fees that are charged to broadcaster in ETH. For more details on the relationship between fees, inflationary token, delegates, and transcoders, see the details in the Livepeer Whitepaper.
+Users who do work on the network will earn fees that are charged to broadcaster in ETH. They will also generate more LPT which will route a higher proportion of work towards them in the future, should they choose to stake it. For more details on the relationship between fees, generated token, delegates, and transcoders, see the details in the Livepeer Whitepaper.
 
 ### How do I delegate?
 
@@ -61,7 +63,7 @@ Here’s more on how to [delegate](https://forum.livepeer.org/t/how-to-stake-and
 
 ### Is Livepeer up and running?
 
-Livepeer is not yet ready for prime-time production use. We do have a [toy network](Toynet) running while we're in development
+Livepeer is not yet ready for prime-time production use. We do have a test network running on Ethereum's Rinkeby testnet prior to launch.
 
 ### When will Livepeer be ready for production use?
 
@@ -69,7 +71,7 @@ It's too soon to say. Our next milestone is to launch to main net in Q2 2018
 
 ### How will the Livepeer token be distributed?
 
-We're focused on the technology and launching a usable network at the moment. The majority of Livepeer tokens over the life of the network will be earned by users who join the network and do work to distribute video. We'll revisit a distribution plan for the initial tokens at genesis upon delivery of successful test network. 
+We're focused on the technology and launching a usable network at the moment. The majority of Livepeer tokens over the life of the network will be earned by users who join the network and do work to transcode and distribute video. We'll revisit a distribution plan for the initial tokens at genesis upon delivery of successful test network. 
 
 ### How can I help?
 
