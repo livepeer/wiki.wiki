@@ -76,8 +76,9 @@ what needs to be accomplished is still being designed. You can [read about the p
 
 - [x] Smart contract implementation
 - [x] Testnet deployment (TestLPT)
-- [ ] Peer review
-- [ ] Bug bounty
+- [x] Peer review
+- [x] Bug bounty
+- [x] Audit
 - [ ] Crowd distribution
 - [ ] Main net deployment
 
