@@ -1,3 +1,5 @@
+*(Note: The below is a proposal for how decentralized governance can evolve in Livepeer. This is covered in Livepeer's Path To Decentralization](https://medium.com/livepeer-blog/livepeers-path-to-decentralization-a9267fd16532). The governance mechanisms described are not yet implemented in Livepeer's alpha release.)*
+
 # Livepeer Governance
 
 The governance mechanisms in Livepeer are designed in order to ensure an efficiently running, high quality, cost effective network for broadcasters. All participants in the Livepeer ecosystem share this responsibility through their participation in various ways, but they all are also empowered through the governance protocol to take action directly.
