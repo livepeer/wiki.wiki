@@ -8,7 +8,7 @@ It will explain what equipment you will need to start.
 
 It will also provide a very simple step-by-step method to install and configure the required software.
 
-It may seem long, but it works. **I hope**. If it doesn't, come and find [me on Gitter](http://gitter.im/chrishobcroft)
+It may seem long, but it works. **I hope**. If it doesn't, contact the [Livepeer Team](https://discord.gg/7wRSUGX).
 
 ## Equipment
 
@@ -22,7 +22,7 @@ In order to create a broadcaster node using [Livepeer](http://livepeer.org) and 
 
     - requires _MacOS 10.10_ or above
 
-  - connected to internet with at least 348kbps upload bandwidth)
+  - connected to internet with at least 348kbps upload bandwidth
 
     - the minimum bitrate possible to stream from  [OBS](http://obsproject.com) is 232kbps, however we recommend 50% contingency when streaming due to _network instabilities_.
     - wired Ethernet connection is preferable but not compulsory - _Wi-Fi_ / 4G is also fine
@@ -185,6 +185,8 @@ You are now streaming on Livepeer
 - Paste the _ETH Address_ into the _Search_ field, and click "SEARCH"
 
 #### You should see HELLO WORLD on a black screen.
+
+If you get an error message `This broadcast is currently offline`, contact the [Livepeer Team](https://discord.gg/7wRSUGX) who can help you to debug.
 
 After this, you are free to stream whatever content you want to configure in [OBS](http://obsproject.com).
 
