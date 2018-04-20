@@ -1,4 +1,5 @@
 # Delegating 
+
 ## What is delegating?
 Think of delegating as committing to the network long term. Delegating and Bonding can be used interchangeably. When you bond, your tokens are locked in for at least as long as the UnbondingPeriod, which will likely be a couple months. It’s like putting down a security deposit.
 
@@ -20,31 +21,88 @@ There are several reasons why it is beneficial for you to choose to delegate:
 3. Earn fees generated from transcoders.
 4. They may wish to be a Transcoder.
 
-# How To
-## How to Delegate
+# How To Delegate
+
+## Where to start
 The easiest way to stake token is to visit explorer.livepeer.org/transcoders 5. This will display a list of active and candidate transcoders on the network, along with the prices they are charging, and some useful stats.
 
 ![](https://discourse-cdn-sjc2.com/standard13/uploads/livepeer/original/1X/54016921dd261e912bd79f9d2d95f1330645f3f4.png)
 
+## Assessing Transcoders
 It is your job as a token holder to research transcoders based upon their past performance, statistics, rates they are charging, and any social campaigns that they’ve posted indicating why they believe they will do a good job for the network. Click on any transcoder to view their on chain statistics. Visit this forum thread to view campaigns that certain transcoders may have posted.
 
-![](https://discourse-cdn-sjc2.com/standard13/uploads/livepeer/original/1X/201858440ec4d6aa99090f8de786758234f5531d.gif)
+There are three spectrums you should assess transcoders on: Performance, Fees, and Social Campaigns. 
+ 
+**Social Campaigns**
+* View each Transcoder’s profile on the Transcoder Campaign forum. Here, you can learn about who the Transcoder is and why they think you should stake towards them. 
+ 
+**Performance and Fee Statistics**
+* Click on any transcoder to view their on chain statistics.
+* Price: This is the amount the Transcoder will charge broadcasters per segment. Wei is the base unit of ethereum, which is 10^18 Wei = 1 ETH. The price illustrated is based on a segment of video, which is 4 seconds
+* Reward Cut: Reward Cut is the percent of the newly minted token that the Transcoder keeps from the round’s inflation distribution. The remainder gets distributed across all bonded nodes in proportion to how much you bond relative to others. For example if this is 20%, that means that if a Transcoder were to receive 100 LPT in block reward and their “reward Cut” were 20%, they would keep 20 LPT and distribute remaining 80%, or 80 LPT
+* Fee share: Fee share is how much the delegator receives of the Price/segment. For example if Fee Share is 25%, If a transcoder were to charge 100WEI in fees per segment, they would pay 25WEI to the bonded nodes
+* Total Stake: Total amount of LPT staked towards this node, including the transcoders own stake 
+
+**Rewards vs Fees**
+Rewards are credited towards your bonded stake. If you have 100 bonded stake, when you credit yourself with rewards, that is automatically in bonded stake. So if you get 10 reward token its 110. If you get fees, since fees in denominated in ETH, it is a separate “Collected Fees”. Those are not restricted from unbonding / bonding period. You are allowed to cash out. Idea behind this is because right now this is a long unbonding period to ensure capital is locked up so that people can be incentivized and punished properly, to make people more entrenched. If you are a transcoder, you need to pay service bills. On the flip side if you have number of jobs and efes, you can sell this ETH to pay for service cost. 
+
+##How to Bond
 
 When you have selected the transcoder you would like to delegate your stake towards, return to the explorer and click the “bond” button using your Ethereum enabled browser (Metamask, Parity, Mist, Toshi, Cipher, etc). It will ask you how many token you would like to bond, and have you confirm an Ethereum transaction.
 
+![](https://discourse-cdn-sjc2.com/standard13/uploads/livepeer/original/1X/201858440ec4d6aa99090f8de786758234f5531d.gif)
+
+* Each row is a different transcoder
+* The transcoder page shows a select number of stats. Clicking on a transcocder dives deeper into their profile, where you can explore stats across four tabs
+
 Remember that you can always change who you are bonded to or unbound if you don’t believe the transcoder is doing a good job, but when you bond, you have to wait for the multi-week unbonding period before you can withdraw your token.
 
-# How to play the game 
+# Applying these Methods: Examples
 
-## Terminology
-* Wei is the base unit of ethereum, which is 10^18 Wei = 1 ETH. 10^18 base unit LPT = 1 LPT. The price illustrated is based on a segment of video, which is 4 seconds
-* Fee share is how much the you as the delegator receive of the Price/segment. So if a Transcoder 1 earns 100 LPT, you receive 5 LPT as part of the fee share. Another way, if a broadcaster pays for a service, 95% goes to T1, 5% goes to Delegators 
-* The Reward is the newly minted LPT. Reward cut is the amount of LPT you as the delegator will receive from the round’s inflation distribution. This gets distributed by how much you bond relative to others. 
+Lets use this example set of transcoders:
+
+![](https://discourse-cdn-sjc2.com/standard13/uploads/livepeer/original/1X/54016921dd261e912bd79f9d2d95f1330645f3f4.png)
+
+Lets say after this round, the reward is 100,000 LPT, so that is how many new tokens are minted.
+
+## Scenario One: Delegate towards the top transcoder 
+
+**Price Per Segment** - This transcoder is charging 150 WEI per 4 second segment of video
+
+**Fee Share** - This transcoder is sharing 10% of their fees from transcoding with their delegators. So of 150WEI, this Transcoder is sharing 10%, or 15 WEI across all delegators
+
+**Reward Share **
+First, you want to calculate how much of that reward a specific Transcoder will get. The tokens get distributed by how much each transcoder has staked relative to transcoders. So you can add up all stake in the network using the “Total Stake” numbers, and see that as a percentage, T1 (Transcoder at the top of the list) has contributed 94.4% of the total stake. So the protocol will distribute 94.4% of the 100,000 reward, or 94,400 LPT to that transcoder. 
+
+Now how much of that is the transcoder taking? If the reward cut is 20%, which means they are keeping 20% (18,880 LPT) of the 94,400 and sharing the remaining 80%  with everyone staked towards them. 
+
+How much will you get? You receive a portion of that LPT in proportion to how much you have staked relative to every other delegator staked toward that transcoder.
+
+Calculating your share. So lets say you staked 1,000 LPT of the 1,338,907 that is staked towards T1 (as it says in Total Stake). You get (1000/1,338,907) * 75,553, or 56 LPT additional that day. 
+
+## Scenario 2: You delegate towards the second Transcoder on the list instead
+
+**Price Per Segment** - This transcoder is charging 10,000 WEI per 4 second segment of video
+
+**Fee Share** - This transcoder is sharing 5% of their fees from transcoding with their delegators. Fee share is **how much the transcoder shares ** with Delegators of the Price/segment. So a broadcaster is paying 10,000 WEI per segment for a service, and 95% goes to that transcoder, while 5%, or 500 WEI, gets shared back across all delegators staked towards them. 
+
+**Reward Cut**
+Reward cut is the amount of LPT the **Transcoder will keep** from the round’s inflation distribution. The transcoder will distribute the remainder in proportion to stake.  So in the case of staking towards Transcoder 2, if 100,000 token are minted and distributed, this transcoder gets 5.6%, since its total stake, 78750.98, is 5.6% of the total amount staked in the entire network (calculated by adding up all stakes). So of the 5,554, this Transcoder’s Reward cut is 10%. This means they are keeping 555 LPT and distributing the remaining 5,554 in proportion to the amount staked. So if you have staked 1000 of the 78750.98, that is 1.3%, or 7 LPT. 
 
 # Getting your tokens and rewards
+
 ## Unbonding
 Delegators who want to unbound can do so after the unbending period which is initialized from the moment of calling bonding manager.unbond() from the transcoder 
+
 If you have bonded your token, and you would like to withdraw, then you can do so. From the time you Unbond(), you have to wait the UnbondingPeriod length of time before you can access your token, which may be set at weeks or months.
+
+#Claiming Fees
+
+The challenge that is addressed through claiming fees is froma computation power perspecctive. 
+Its hard to distribute all the proceeds accordingly after each time transcoder accumulates fees or rewards. For example, during a round, a transcoder Accumulates 1000 tokens fees and rewards, from a smart contract Point of View, if you have 10,000 delegators, it cant properly distribute  all proportional rewards shares because there are so many delegators, as a smart contract only has a limited amt of computational capcity so its just not feasible. This claim fees workaround tries to get around that but we know, it creates quirky UX features. 
+Each time the transcoder accumulates rewards, instead of them actively distributing for a given round to all delegators, the transcoder will pool rewards into a pool. Now there is a pool of reward tokens from all rounds that have occured. Any time a delegator is able to claim his or her reward share for a specific round that has occured from that pool, so now instead of transcoder distributing shares, each delegator is responsible for claiming their own reward share after it has been distributed. That is a workaround to put the computation for your own reward and fees on yourself. Now each person triggers a function in the smart contract that triggers a reward share for a given round, We dont run into computational capacity issue where you have to distirbute 1,000 reward shares to 10,000 different people in one single transaction. Instead you have each delegator after the rewards have been distributed run their individual transaction to calculate their own reward share in that given round. 
+
+Current set up is that whenever you bond to someone else, say you have been bonded to T2 for a couple of rounds and now you want to bond to someone else. You must claim your rewaerds and fees before bonding to another Transcoder. If you have not, when you try to bond to transcoder 3, when you submit the transaction, it will claim all rewards and fees since last time you claimed since delegating to trascoder. Only once you have claimed all rewards and fees associated with the current transcoder can you delegate towards another Transcoder. This is because we want to make sure the values are in sync, such that when you move tokens to a separate transcoder you want to credit yourself with all reward an dfee shares that you have been owed for however much time you have been delegated toward transcoder. Now you are up to date information wise and it can be used to dlegate twards someone else. 
 
 # FAQ
 
