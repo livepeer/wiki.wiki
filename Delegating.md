@@ -44,9 +44,10 @@ There are three spectrums you should assess transcoders on: Performance, Fees, a
 * Total Stake: Total amount of LPT staked towards this node, including the transcoders own stake 
 
 **Rewards vs Fees**
+
 Rewards are credited towards your bonded stake. If you have 100 bonded stake, when you credit yourself with rewards, that is automatically in bonded stake. So if you get 10 reward token its 110. If you get fees, since fees in denominated in ETH, it is a separate “Collected Fees”. Those are not restricted from unbonding / bonding period. You are allowed to cash out. Idea behind this is because right now this is a long unbonding period to ensure capital is locked up so that people can be incentivized and punished properly, to make people more entrenched. If you are a transcoder, you need to pay service bills. On the flip side if you have number of jobs and efes, you can sell this ETH to pay for service cost. 
 
-##How to Bond
+## How to Bond
 
 When you have selected the transcoder you would like to delegate your stake towards, return to the explorer and click the “bond” button using your Ethereum enabled browser (Metamask, Parity, Mist, Toshi, Cipher, etc). It will ask you how many token you would like to bond, and have you confirm an Ethereum transaction.
 
@@ -71,14 +72,15 @@ Lets say after this round, the reward is 100,000 LPT, so that is how many new to
 
 **Fee Share** - This transcoder is sharing 10% of their fees from transcoding with their delegators. So of 150WEI, this Transcoder is sharing 10%, or 15 WEI across all delegators
 
-**Reward Share **
-First, you want to calculate how much of that reward a specific Transcoder will get. The tokens get distributed by how much each transcoder has staked relative to transcoders. So you can add up all stake in the network using the “Total Stake” numbers, and see that as a percentage, T1 (Transcoder at the top of the list) has contributed 94.4% of the total stake. So the protocol will distribute 94.4% of the 100,000 reward, or 94,400 LPT to that transcoder. 
+**Reward Share**
 
-Now how much of that is the transcoder taking? If the reward cut is 20%, which means they are keeping 20% (18,880 LPT) of the 94,400 and sharing the remaining 80%  with everyone staked towards them. 
+* First, you want to calculate how much of that reward a specific Transcoder will get. The tokens get distributed by how much each transcoder has staked relative to transcoders. So you can add up all stake in the network using the “Total Stake” numbers, and see that as a percentage, T1 (Transcoder at the top of the list) has contributed 94.4% of the total stake. So the protocol will distribute 94.4% of the 100,000 reward, or 94,400 LPT to that transcoder. 
 
-How much will you get? You receive a portion of that LPT in proportion to how much you have staked relative to every other delegator staked toward that transcoder.
+* Now how much of that is the transcoder taking? If the reward cut is 20%, which means they are keeping 20% (18,880 LPT) of the 94,400 and sharing the remaining 80%  with everyone staked towards them. 
 
-Calculating your share. So lets say you staked 1,000 LPT of the 1,338,907 that is staked towards T1 (as it says in Total Stake). You get (1000/1,338,907) * 75,553, or 56 LPT additional that day. 
+* How much will you get? You receive a portion of that LPT in proportion to how much you have staked relative to every other delegator staked toward that transcoder.
+
+* Calculating your share. So lets say you staked 1,000 LPT of the 1,338,907 that is staked towards T1 (as it says in Total Stake). You get (1000/1,338,907) * 75,553, or 56 LPT additional that day. 
 
 ## Scenario 2: You delegate towards the second Transcoder on the list instead
 
@@ -96,7 +98,7 @@ Delegators who want to unbound can do so after the unbending period which is ini
 
 If you have bonded your token, and you would like to withdraw, then you can do so. From the time you Unbond(), you have to wait the UnbondingPeriod length of time before you can access your token, which may be set at weeks or months.
 
-#Claiming Fees
+## Claiming Fees
 
 The challenge that is addressed through claiming fees is froma computation power perspecctive. 
 Its hard to distribute all the proceeds accordingly after each time transcoder accumulates fees or rewards. For example, during a round, a transcoder Accumulates 1000 tokens fees and rewards, from a smart contract Point of View, if you have 10,000 delegators, it cant properly distribute  all proportional rewards shares because there are so many delegators, as a smart contract only has a limited amt of computational capcity so its just not feasible. This claim fees workaround tries to get around that but we know, it creates quirky UX features. 
@@ -106,15 +108,17 @@ Current set up is that whenever you bond to someone else, say you have been bond
 
 # FAQ
 
-How much token will I earn from bonding?
+**How much token will I earn from bonding?**
 That depends on how much total bonded stake there is, and what the inflation rate is set at. If the network is going to issue 10% more token this year, and 50% of all the token on the network is bonded, and you bond all year, then you will earn 20% more token. At the beginning of the year 50% of the network was bonded and 50% of the network was bonded. The additional 10% of tokens all went to the portion that was bonded. So at the end of the year the bonded holders now hold 54.5% of the network token. Their network ownership increased in exchange for making the network useful, secure, and high quality.
 
-Why would I delegate my bond towards another transcoder?
+**Why would I delegate my bond towards another transcoder?**
 You likely don’t want to be a transcoder on the Livepeer network yourself unless you’re running reliable always on hardware, have a lot of bandwidth, and can do the DevOps work to keep the Livepeer processes running around the clock. Instead you should delegate towards other users who have proven that they can do this and create a high quality network. In exchange for doing so, you’ll receive newly minted tokens from the network’s inflation, and you’ll receive a share of the fees the transcoder earns.
 
-Is it ok not to bond?
+**Is it ok not to bond?**
 Yes. If you are planning to spend your Livepeer Token to broadcast video in the short term, then you shouldn’t bond. You don’t need to…you’re planning to use the token quickly anyway. If you’re holding token for a long time though without spending it, then your ownership % of the network will decrease if you do not bond however.
 
-Can I bond more stake later?
+**Can I bond more stake later?**
 Yes, you can always add more bond. In addition, the newly minted tokens from inflation will be added to your bonded balance so it will grow over time. The fees that transcoders who you delegate towards pay out to you will be added to your unbonded token balance in the current design?
 
+**Why do I have some fees in ETH and some in LPT?**
+Rewards are credited towards your bonded stake. If you have 100 bonded stake, when you credit yourself with rewards, that is automatically in bonded stake. So if you get 10 reward token its 110. If you get fees, since fees in denominated in ETH, it is a separate “Collected Fees”. Those are not restricted from unbonding / bonding period. You are allowed to cash out. Idea behind this is because right now this is a long unbonding period to ensure capital is locked up so that people can be incentivized and punished properly, to make people more entrenched. If you are a transcoder, you need to pay service bills. On the flip side if you have number of jobs and efes, you can sell this ETH to pay for service cost. 
