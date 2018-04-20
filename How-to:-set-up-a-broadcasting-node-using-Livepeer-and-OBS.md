@@ -57,6 +57,7 @@ In order to create a broadcaster node using [Livepeer](http://livepeer.org) and 
 
 - create a _Passphrase_
 
+  - `When you type, no characters will appear on the screen.`
   - This is used to **lock** and **unlock** your account, so _**keep it safe**_
   - You will be asked for this _every time_ you start running the node.
   - Enter this _Passphrase_ twice to validate
