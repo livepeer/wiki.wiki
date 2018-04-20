@@ -62,7 +62,7 @@ Remember that you can always change who you are bonded to or unbound if you donâ
 
 Lets use this example set of transcoders:
 
-![](https://discourse-cdn-sjc2.com/standard13/uploads/livepeer/original/1X/54016921dd261e912bd79f9d2d95f1330645f3f4.png)
+![](https://forum.livepeer.org/uploads/livepeer/original/1X/694cea86a6e6c5bbf15e84f00db269cb08e70b05.png)
 
 Lets say after this round, the reward is 100,000 LPT, so that is how many new tokens are minted.
 
