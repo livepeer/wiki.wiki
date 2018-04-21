@@ -37,7 +37,7 @@ In order to create a broadcaster node using [Livepeer](http://livepeer.org) and 
 
 - Go to [go-livepeer software release page](https://github.com/livepeer/go-livepeer/releases)
 
-- Download the .zip file corresponding to your operating system (Linux, _Mac_)
+- Download the .zip file corresponding to your operating system (Linux = linux, _Mac_ = _Darwin_)
 
 - Extract the content of the .zip file into your _favourite folder_
 
