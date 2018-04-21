@@ -115,7 +115,7 @@ That depends on how much total bonded stake there is, and what the inflation rat
 You likely don’t want to be a transcoder on the Livepeer network yourself unless you’re running reliable always on hardware, have a lot of bandwidth, and can do the DevOps work to keep the Livepeer processes running around the clock. Instead you should delegate towards other users who have proven that they can do this and create a high quality network. In exchange for doing so, you’ll receive newly minted tokens from the network’s inflation, and you’ll receive a share of the fees the transcoder earns.
 
 **Is it ok not to bond?**
-Yes. If you are planning to spend your Livepeer Token to broadcast video in the short term, then you shouldn’t bond. You don’t need to…you’re planning to use the token quickly anyway. If you’re holding token for a long time though without spending it, then your ownership % of the network will decrease if you do not bond however.
+Yes. It is okay not to bond. However if you’re holding token for a long time though without bonding it, then your relative power to do work on the network will decrease if you do not bond. The protocol assigns new token to those who bond, increasing their ability to do work in the future.
 
 **Can I bond more stake later?**
 Yes, you can always add more bond. In addition, the newly minted tokens from inflation will be added to your bonded balance so it will grow over time. The fees that transcoders who you delegate towards pay out to you will be added to your unbonded token balance in the current design?
