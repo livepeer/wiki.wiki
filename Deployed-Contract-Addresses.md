@@ -1,0 +1,17 @@
+# Rinkeby
+- Controller: [0x37dC71366Ec655093b9930bc816E16e6b587F968](https://rinkeby.etherscan.io/address/0x37dC71366Ec655093b9930bc816E16e6b587F968)
+- LivepeerToken: [0x24f56eF2fED379421BEE64Ecafc2bC744f72522b](https://rinkeby.etherscan.io/address/0x24f56eF2fED379421BEE64Ecafc2bC744f72522b)
+- LivepeerVerifier: [0x162B462d81456fDb486b8f3b0316d13878829045](https://rinkeby.etherscan.io/address/0x162b462d81456fdb486b8f3b0316d13878829045)
+- Minter: [0xbbce46C5C018497f13197024171Fd442d9EF5a25](https://rinkeby.etherscan.io/address/0xbbce46C5C018497f13197024171Fd442d9EF5a25)
+- BondingManager (Proxy): [0xF6b0Ceb5e3f25b6FBecf8186F8A68B4E42A96a17]
+(https://rinkeby.etherscan.io/address/0xF6b0Ceb5e3f25b6FBecf8186F8A68B4E42A96a17)
+- BondingManager (Target): [0x86Fcf1418535A76763039faFb0023855ECa0bB48](https://rinkeby.etherscan.io/address/0x86fcf1418535a76763039fafb0023855eca0bb48)
+- JobsManager (Proxy): [0x0A209545bb10bC2F78713a2699795ECfEa76762D](https://rinkeby.etherscan.io/address/0x0a209545bb10bc2f78713a2699795ecfea76762d)
+- JobsManager (Target): [0x65276A141e914eA8100DE2660A17632546f20e9d](https://rinkeby.etherscan.io/address/0x65276a141e914ea8100de2660a17632546f20e9d)
+- RoundsManager (Proxy): [0xEB0EF46B5771D523402234FF0d7596d2C62411dE](https://rinkeby.etherscan.io/address/0xEB0EF46B5771D523402234FF0d7596d2C62411dE)
+- RoundsManager (Target): [0xE0F05Ad1eEB0aBf849E843632eCAeDBf56CA2901](https://rinkeby.etherscan.io/address/0xe0f05ad1eeb0abf849e843632ecaedbf56ca2901)
+- LivepeerTokenFaucet: [0xD69A2eC8f2F83267CE82A6d01837045BaE0EB9Bc](https://rinkeby.etherscan.io/address/0xD69A2eC8f2F83267CE82A6d01837045BaE0EB9Bc)
+- SortedDoublyLL: [0xD9Fff7E9c61648B16c6FB24b0119841221Bcfd3E](https://rinkeby.etherscan.io/address/0xd9fff7e9c61648b16c6fb24b0119841221bcfd3e)
+- MerkleProof: [0xA3866C21062E6d308F03e26e8d654bBcCb444978](https://rinkeby.etherscan.io/address/0xa3866c21062e6d308f03e26e8d654bbccb444978)
+- ECRecovery: [0x95845C221c39Fa6515Badfc7463C97E8Df3ab87F](https://rinkeby.etherscan.io/address/0x95845c221c39fa6515badfc7463c97e8df3ab87f)
+- JobLib: [0x8a1C49721934EFBBF1B330376c786b7a503Fa4a8](https://rinkeby.etherscan.io/address/0x8a1c49721934efbbf1b330376c786b7a503fa4a8)
