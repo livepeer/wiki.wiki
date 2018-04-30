@@ -1,3 +1,22 @@
+# Mainnet
+- Controller: [0xa94e49bdbb0bfdb920ec1e441b1c408ead94c9bc](https://etherscan.io/address/0xa94e49bdbb0bfdb920ec1e441b1c408ead94c9bc)
+- LivepeerToken: [0xecb81b96e169882b8d6276b87a19cb47efbd1c4a](https://etherscan.io/address/0xecb81b96e169882b8d6276b87a19cb47efbd1c4a)
+- LivepeerVerifier: [0xc45f6918f7bcac7abc8fe05302b3cdf39776cdeb](https://etherscan.io/address/0xc45f6918f7bcac7abc8fe05302b3cdf39776cdeb)
+- Minter: [0x42b486cd262a3b52c69dd8df3e040419531af014](https://etherscan.io/address/0x42b486cd262a3b52c69dd8df3e040419531af014)
+- BondingManager (Proxy): [0x1f86cbd67b86c73c9dd59fafbee80d4fd4acaf93](https://etherscan.io/address/0x1f86cbd67b86c73c9dd59fafbee80d4fd4acaf93)
+- BondingManager (Target): [0x1b096eb8acff7b992bb9b9210bd70dec3652dc61](https://etherscan.io/address/0x1b096eb8acff7b992bb9b9210bd70dec3652dc61)
+- JobsManager (Proxy): [0x2922f42f95e5a64da5b834a4dd0c1af547d4bdcc](https://etherscan.io/address/0x2922f42f95e5a64da5b834a4dd0c1af547d4bdcc)
+- JobsManager (Target): [0xd3dff3e1599292f4279cba01eb209a2228f06db0](https://etherscan.io/address/0xd3dff3e1599292f4279cba01eb209a2228f06db0)
+- RoundsManager (Proxy): [0x0528e5652b016fc3ffab1670536b2a9d6bcde431](https://etherscan.io/address/0x0528e5652b016fc3ffab1670536b2a9d6bcde431)
+- RoundsManager (Target): [0x71344db968bcda7a4013f6020d331953d1742f04](https://etherscan.io/address/0x71344db968bcda7a4013f6020d331953d1742f04)
+- GenesisManager: [0xd78b6bd09cd28a83cfb21afa0da95c685a6bb0b1](https://etherscan.io/address/0xd78b6bd09cd28a83cfb21afa0da95c685a6bb0b1)
+- MerkleMine: [0xe999ac1e8065d112ff3af3d8440bde70f1cb42f1](https://etherscan.io/address/0xe999ac1e8065d112ff3af3d8440bde70f1cb42f1)
+- SortedDoublyLL: [0x1a0b2ca69ca2c7f96e2529faa6d63f881655d81a](https://etherscan.io/address/0x1a0b2ca69ca2c7f96e2529faa6d63f881655d81a)
+- MerkleProof: [0x289ba1701c2f088cf0faf8b3705246331cb8a839](https://etherscan.io/address/0x289ba1701c2f088cf0faf8b3705246331cb8a839)
+- ECRecovery: [0xd8e8328501e9645d16cf49539efc04f734606ee4](https://etherscan.io/address/0xd8e8328501e9645d16cf49539efc04f734606ee4)
+- JobLib: [0x4969dccf5186e1c49411638fc8a2a020fdab752e](https://etherscan.io/address/0x4969dccf5186e1c49411638fc8a2a020fdab752e)
+
+
 # Rinkeby
 - Controller: [0x37dC71366Ec655093b9930bc816E16e6b587F968](https://rinkeby.etherscan.io/address/0x37dC71366Ec655093b9930bc816E16e6b587F968)
 - LivepeerToken: [0x24f56eF2fED379421BEE64Ecafc2bC744f72522b](https://rinkeby.etherscan.io/address/0x24f56eF2fED379421BEE64Ecafc2bC744f72522b)
