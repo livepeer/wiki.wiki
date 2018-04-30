@@ -3,7 +3,7 @@
 ## What is delegating?
 Think of delegating as committing to the network long term. Delegating and Bonding can be used interchangeably. When you bond, your tokens are locked in for at least as long as the UnbondingPeriod, which will likely be a couple months. It’s like putting down a security deposit.
 
-Your responsibility as a token holder is to either vote for yourself as a transcoder or to delegate your vote towards another transcoder who you think will help the network.
+Your responsibility as a token holder is to either do the work (transcoder), or stake towards someone to do the work for you (delegator). 
 
 In exchange, you earn newly minted token and fees from the network, growing your total ownership in the network. People who do not bond will have easy access to their tokens and liquidity, but their ownership in the network will decrease as new tokens are released that they won’t receive. While people who bond will give up immediate liquidity in exchange for growing their ownership in the network, and helping to make the network high quality and secure.
 
