@@ -1,5 +1,7 @@
 These are some of the frequently asked questions about the Livepeer Project. Feel free to ask more [in our forum](http://forum.livepeer.org), and we will update the popular ones here.
 
+## General Questions
+
 ### What is Livepeer?
 
 Livepeer is an open source project that is focused on decentralizing live video broadcasting (streaming) over the internet. 
@@ -30,11 +32,22 @@ Money. People who run the Livepeer software can earn Livepeer Token, which may h
 
 ### Is Livepeer built on a blockchain?
 
-Yes, the Livepeer protocol that defines the security and incentives to get users to run the Livepeer software is built atop the Ethereum blokchain.
+Yes, the Livepeer protocol that defines the security and incentives to get users to run the Livepeer software is built atop the Ethereum blockchain.
 
 ### Where can I get more technical information about the Livepeer protocol?
 
 [The Livepeer Whitepaper](https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md).
+
+## Token Distribution 
+
+### Is Livepeer up and running?
+
+Livepeer launched to Ethereum mainn et on April 30th 
+
+### How is the Livepeer token being distributed?
+Learn about the token distribution at livepeer.org/participate 
+
+## LP Token 
 
 ### What is Livepeer token?
 
@@ -44,9 +57,7 @@ Livepeer token on the other hand, is the token that is staked by users looking t
 
 ### How can I get LPT?
 
-The Livepeer Protocol will specify 10,000,000 initial LPT to be created over an approximately 18 month period at genesis. This initial token balance will be generated according to the genesis parameters by the crowd, team, early supporters, and community in a gradual rollout over the next 18–24 months. 
-
-In order to facilitate your involvement, join [Discord](https://discord.gg/RR4kFAh):  and [Newsletter](http://eepurl.com/cRKviT) for updates on network launch. 
+The Livepeer Protocol will specify 10,000,000 initial LPT to be created over an approximately 18 month period at genesis. This initial token balance will be generated according to the genesis parameters by the crowd, team, early supporters, and community in a gradual rollout over the next 18–24 months. Learn more at livepeer.org/participate
 
 ### How can Livepeer Token be used? 
 
@@ -56,25 +67,20 @@ The main use of LPT is to stake it. Staking means depositing some token into a s
 
 Users who do work on the network will earn fees that are charged to broadcaster in ETH. They will also generate more LPT which will route a higher proportion of work towards them in the future, should they choose to stake it. For more details on the relationship between fees, generated token, delegates, and transcoders, see the details in the Livepeer Whitepaper.
 
+## Delegating 
+
 ### How do I delegate?
+Read our [Delegator Wiki](https://github.com/livepeer/wiki/wiki/Delegating)
 
-Visit explorer.livepeer.org/transcoders. 
-Here’s more on how to [delegate](https://forum.livepeer.org/t/how-to-stake-and-delegate-lpt-in-order-to-participate-in-the-network/177)
+### Where can I stake towards a Transcoder?
+Visit explorer.livepeer.org/transcoders
 
-### Is Livepeer up and running?
-
-Livepeer is not yet ready for prime-time production use. We do have a test network running on Ethereum's Rinkeby testnet prior to launch.
-
-### When will Livepeer be ready for production use?
-
-It's too soon to say. Our next milestone is to launch to main net in Q2 2018
-
-### How will the Livepeer token be distributed?
-
-We're focused on the technology and launching a usable network at the moment. The majority of Livepeer tokens over the life of the network will be earned by users who join the network and do work to transcode and distribute video. We'll revisit a distribution plan for the initial tokens at genesis upon delivery of successful test network. 
+## Contributing to the community
 
 ### How can I help?
 
-We need lots of help! The best place to start is to introduce yourself in our [community chat](https://discord.gg/RR4kFAh) and state how you're interested in contributing. At the moment many of the most helpful ways to contribute are through development, but we also need community help with product definition, design, translation, and more.
+We need lots of help! 
+* The best place to start is to introduce yourself in our [community chat](https://discord.gg/RR4kFAh) and state how you're interested in contributing. At the moment many of the most helpful ways to contribute are through development, but we also need community help with product definition, design, translation, and more.
+* Here is a list of [research tracks](https://medium.com/livepeer-blog/livepeer-research-tracks-1abf5eb5f90a)
 
 
