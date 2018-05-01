@@ -4,11 +4,9 @@
 
 This document is a recipe for how to get started broadcasting on Livepeer.
 
-It will explain what equipment you will need to start.
+It will explain what equipment you will need to start. It will also provide a very simple step-by-step method to install and configure the required software.
 
-It will also provide a very simple step-by-step method to install and configure the required software.
-
-It may seem long, but it works. **I hope**. If it doesn't, contact the [Livepeer Team](https://discord.gg/7wRSUGX).
+It may seem long, but it works. **I hope**. If it doesn't work, please contact Chris Hobcroft at chris@livepeer.org.
 
 ## Equipment
 
