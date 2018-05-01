@@ -1,4 +1,4 @@
-These are some of the frequently asked questions about the Livepeer Project. Feel free to ask more [in our forum](http://forum.livepeer.org), and we will update the popular ones here.
+These are some of the frequently asked questions about the Livepeer Project. Feel free to ask more [in our forum](http://forum.livepeer.org), and we will update the common ones here.
 
 ## General Questions
 
@@ -41,11 +41,27 @@ Yes, the Livepeer protocol that defines the security and incentives to get users
 ## Token Distribution 
 
 ### Is Livepeer up and running?
-
-Livepeer launched to Ethereum mainn et on April 30th 
+Livepeer launched to Ethereum main net on April 30th
 
 ### How is the Livepeer token being distributed?
-Learn about the token distribution at livepeer.org/participate 
+Learn about the token distribution at livepeer.org/participate
+
+### How do I merklemine?
+https://forum.livepeer.org/t/livepeer-genesis-and-merklemine-parameters/207 
+You have 3 options:
+1. Merkle Mine Dapp. Your eligible account is accessible through a web3 enabled browser like Metamask, Mist, Toshi, Status, Cipher, Parity, etc.
+2. Merkle Mine Command Line Scripts. You have a JSON Keystore file for your eligible account, and you would like to use the command line to generate your transaction
+3. You want to choose your own method for generating and signing the transaction containing your proof: Follow the SPEC(https://github.com/livepeer/merkle-mine/blob/master/SPEC.md)
+
+### I am getting an error when I use the DApp
+If you are using the DApp, read:
+https://forum.livepeer.org/t/common-troubleshooting-questions-using-merklemine-dapp/205
+
+If you are using the command line:
+https://forum.livepeer.org/t/common-troubleshooting-questions-merkle-mine-client-scripts/206
+
+### I did not get qualify - how can I participate?
+There are a lot of other ways to get involved and earn LPT from contributing on livepeer js to grant programs to hosting a meetup - Check out the [community node](https://livepeercommunity.org) and join a community call to learn more, and we'll help get you started! 
 
 ## LP Token 
 
@@ -75,6 +91,9 @@ Read our [Delegator Wiki](https://github.com/livepeer/wiki/wiki/Delegating)
 ### Where can I stake towards a Transcoder?
 Visit explorer.livepeer.org/transcoders
 
+### Where can I view transcoder campaigns?
+Visit [Transcoder Forum](https://forum.livepeer.org/c/transcoders)
+
 ## Contributing to the community
 
 ### How can I help?
@@ -82,5 +101,6 @@ Visit explorer.livepeer.org/transcoders
 We need lots of help! 
 * The best place to start is to introduce yourself in our [community chat](https://discord.gg/RR4kFAh) and state how you're interested in contributing. At the moment many of the most helpful ways to contribute are through development, but we also need community help with product definition, design, translation, and more.
 * Here is a list of [research tracks](https://medium.com/livepeer-blog/livepeer-research-tracks-1abf5eb5f90a)
+* Contribute to [livepeerjs](https://github.com/livepeer/livepeerjs)
 
 
