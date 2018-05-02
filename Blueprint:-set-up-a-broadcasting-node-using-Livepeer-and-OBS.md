@@ -4,7 +4,9 @@
 
 This document is a recipe for how to get started broadcasting on Livepeer.
 
-It will explain what equipment you will need to start. It will also provide a very simple step-by-step method to install and configure the required software.
+It will use Livepeer's TESTNET system, running in Ethereum's Rinkeby testnet. This means that the Ethereum / Livepeer Tokens (LPT) used are all "fake".
+
+The document will explain what basic equipment you will need to start. It will also provide a very simple step-by-step method to install and configure the required software.
 
 It may seem long, but it works. **I hope**. If it doesn't work, please contact Chris Hobcroft at chris@livepeer.org.
 
