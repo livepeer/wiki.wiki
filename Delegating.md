@@ -100,7 +100,7 @@ If you have bonded your token, and you would like to withdraw, then you can do s
 
 ## Claiming Fees
 
-The transcoder pool is reset each round (approx every 24h) based on who's got the most stake, and that's when new token is generated for claiming. But you need to claim the token yourself. Because of Ethereum gas limits, you can claim token for up to 20 rounds at a time.  Our explorer UI attempts to mask this issue by submitting multiple transactions if you're more than 20 rounds behind, but it still requires a manual confirmation for each tx with Metamask. The CLI does this automatically.
+The transcoder pool is reset each round (approx every 24h) based on who's got the most stake, and that's when new token is generated for claiming. But you need to claim the token yourself. Because of Ethereum gas limits, you can claim token for up to 20 rounds at a time.  Claim() is necessary once in awhile, but only 1x/every 20 rounds (or just batch multipel txns later to claim for 40 rounds, 60 rounds, etc). So it's not something you have to show up to do every day or anything if you're just delegating. Our explorer UI attempts to mask this issue by submitting multiple transactions if you're more than 20 rounds behind, but it still requires a manual confirmation for each tx with Metamask. The CLI does this automatically.
 
 Claim here:  https://explorer.livepeer.org/me/delegating
 
