@@ -4,19 +4,19 @@
 
 This document is a recipe for how to get started broadcasting on Livepeer.
 
-It will use Livepeer's TESTNET system, running in Ethereum's Rinkeby testnet. This means that the Ethereum / Livepeer Tokens (LPT) used are all "fake".
+The document will explain what basic equipment you will need to start.
 
-The document will explain what basic equipment you will need to start. It will also provide a very simple step-by-step method to install and configure the required software.
+It will also provide a very simple step-by-step method to install and configure the required software.
 
-It may seem long, but it works. **I hope**. If it doesn't work, please contact Chris Hobcroft at chris@livepeer.org.
+If you have any feedback on this, please send to me at chris at livepeer dot org.
 
 ## Equipment
 
 In order to create a broadcaster node using [Livepeer](http://livepeer.org) and Open Broadcast Studio ([OBS](http://obsproject.com)) you will need:
 
-- 1 x laptop / desktop / server + peripherals
+- 1 x laptop / desktop / server
 
-  - running Linux or _Apple Mac_ (starting from a clean OS install is **not** required but always preferable)
+  - running Linux or _Apple Mac_
 
     - binaries are compiled for x86-64
 
@@ -24,10 +24,11 @@ In order to create a broadcaster node using [Livepeer](http://livepeer.org) and 
 
   - connected to internet with at least 348kbps upload bandwidth
 
-    - the minimum bitrate possible to stream from  [OBS](http://obsproject.com) is 232kbps, however we recommend 50% contingency when streaming due to _network instabilities_.
-    - wired Ethernet connection is preferable but not compulsory - _Wi-Fi_ / 4G is also fine
+    - the minimum bitrate possible to stream from  [OBS](http://obsproject.com) is 232kbps
+    - We recommend 50% contingency when streaming due to _network instabilities_.
+    - wired Ethernet connection is typically more stable, although Wi-Fi_ / 4G / 3G are also good
 
-  - with power supply (_battery_ or _power supply_)
+  - with power supply (_battery_ or _mains power supply_)
 
 ## Method
 
@@ -51,7 +52,7 @@ In order to create a broadcaster node using [Livepeer](http://livepeer.org) and 
 ./livepeer -rinkeby -v 6
 ```
 
-`-rinkeby` is to connect to the Rinkeby Ethereum Testnet
+`-rinkeby` is to connect to the Rinkeby Ethereum Testnet. If you would like to connect to the mainnet system, remove this section.
 
 `-v 6` is to output the highest level of logging
 
@@ -88,7 +89,7 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
   - This will display the configuration of the node
   - Also, this provides a richer _menu-based_ command-line-interface to help you to get started
 
-- get test Ethereum
+- get test Ethereum (if you are connected to the mainnet, this will be real Ethereum)
 
   - this method requires access to an account on [twitter](http://www.twitter.com), [facebook](http://www.facebook.com) or [google+](http://plus.google.com). This is to stop automated trolls from attacking parts of the network.
 
