@@ -70,7 +70,7 @@ In order to create a broadcaster node using [Livepeer](http://livepeer.org) and 
 When you see the following message, then the streaming node is running:
 
 ```
-LPMS Server listening on :1935
+LPMS Server listening on rtmp://127.0.0.1:1935
 ```
 
 
