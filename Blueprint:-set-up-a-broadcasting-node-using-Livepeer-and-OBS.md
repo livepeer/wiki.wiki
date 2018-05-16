@@ -134,7 +134,7 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
 
   - this deposit covers your broadcasting costs
 
-  - enter `13` into `livepeer_cli` to select `13. Deposit (ETH)`
+  - enter `12` into `livepeer_cli` to select `12. Deposit (ETH)`
 
   - enter an _amount_ you would like to _**deposit**_, and press return
 
@@ -161,6 +161,12 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
 - Under _Stream Type_ select Custom Streaming Server
 
 - for URL, put `rtmp://localhost:1935`
+
+- Click _Output_ from the menu on the left of the "Settings" window
+
+- Under "Output Mode", select "Advanced"
+
+- Set the "Encoder" to "x264" , "Rate Control" to "CBR" and "Keyframe Interval" to 4
 
 - Click "OK" to close the "Settings" window
 
