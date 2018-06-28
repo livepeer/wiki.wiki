@@ -1,0 +1,1 @@
+Moved to https://github.com/livepeer/wiki/blob/master/Deployed-Contract-Addresses.md
