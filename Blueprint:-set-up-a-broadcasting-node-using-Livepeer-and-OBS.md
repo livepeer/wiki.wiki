@@ -178,6 +178,8 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
 
 - Click _**OK**_
 
+**Note:** If you want to broadcast video, you need to select "Video Capture Devices" in "Sources" and select your camera.
+
 ### Start broadcasting and monitoring
 
 - Ensure livepeer is running (see instructions above)
