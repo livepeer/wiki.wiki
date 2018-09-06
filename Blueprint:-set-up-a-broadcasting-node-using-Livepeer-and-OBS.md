@@ -136,8 +136,8 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
 
   - enter `12` into `livepeer_cli` to select `12. Deposit (ETH)` (this number might vary)
 
-  - enter an _amount_ you would like to _**deposit**_, and press return (suggestion: 1000000000000000000 or 1 ETH)
-
+  - enter an _amount_ you would like to _**deposit**_, and press return 
+    - Suggestion: 1000000000000000000 or 1 ETH
     - This can take _up to 10 minutes_ to arrive, but often happens in seconds, _maybe faster_
     - You can use [Etherscan's Rinkeby Explorer](https://rinkeby.etherscan.io) to view the details of your _ETH Account_.
     - There should now be 2 transactions
