@@ -141,6 +141,8 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
     - This can take _up to 10 minutes_ to arrive, but often happens in seconds, _maybe faster_
     - You can use [Etherscan's Rinkeby Explorer](https://rinkeby.etherscan.io) to view the details of your _ETH Account_.
     - There should now be 2 transactions
+- If on testnet, enter `15` into `livepeer_cli` to select `15. Set broadcast config` (this number might vary)
+  - enter `200` (this will prevent you from being paired with an unmaintained transcoder)
 
 ### You are now ready to broadcast on Livepeer.
 
