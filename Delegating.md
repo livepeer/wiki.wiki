@@ -24,7 +24,7 @@ There are several reasons why it is beneficial for you to choose to delegate:
 # How To Delegate
 
 ## Where to start
-The easiest way to stake token is to visit explorer.livepeer.org/transcoders. This will display a list of active and candidate transcoders on the network, along with the prices they are charging, and some useful stats.
+The easiest way to stake token is to visit [explorer.livepeer.org/transcoders](https://explorer.livepeer.org/transcoders). This will display a list of active and candidate transcoders on the network, along with the prices they are charging, and some useful stats.
 
 ![](https://discourse-cdn-sjc2.com/standard13/uploads/livepeer/original/1X/54016921dd261e912bd79f9d2d95f1330645f3f4.png)
 
