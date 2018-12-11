@@ -142,7 +142,8 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
     - You can use [Etherscan's Rinkeby Explorer](https://rinkeby.etherscan.io) to view the details of your _ETH Account_.
     - There should now be 2 transactions
 - If on testnet, enter `15` into `livepeer_cli` to select `15. Set broadcast config` (this number might vary)
-  - enter `200` (this will prevent you from being paired with an unmaintained transcoder)
+  - enter `300` (this will prevent you from being paired with an unmaintained transcoder)
+- Initialize the round through the `livepeer_cli` by selecting `5. Invoke initialize round`
 
 ### You are now ready to broadcast on Livepeer.
 
