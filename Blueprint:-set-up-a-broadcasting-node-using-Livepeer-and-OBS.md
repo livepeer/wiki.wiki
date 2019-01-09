@@ -190,12 +190,14 @@ _Sometimes you will see error messages about transaction gas limit, this is due 
 - Click _Start Streaming_ in [OBS](http://obsproject.com).
 
 ```
-You are now streaming on Livepeer
+You are now streaming using Livepeer
 ```
 
-- Open [Livepeer's Media Browser](https://media.livepeer.org/) in a web browser
+- Open your terminal window to view your stream using ffplay: `ffplay http://localhost:8935/stream/<your-stream-id>.m3u8`
 
-- Paste the _ETH Address_ into the _Search_ field, and click "SEARCH"
+- Alternatively, you can use any existing video player like Safari browser, or VLC to view the stream, by pasting the above URL into the URL bar or location field.
+
+- If you would like the outside world to be able to view your stream, open up port 8935 publicly, and share your machine's IP or DNS address to a viewer so they can play your stream at `http://<your-ip-or-hostname>/stream/<your-stream-id>.m3u8`. Put a CDN in front of your node to reach many users at scale. *Instructions coming soon for configuring popular CDNs for this purpose.*
 
 #### You should see HELLO WORLD on a black screen.
 
