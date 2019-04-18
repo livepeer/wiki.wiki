@@ -47,9 +47,7 @@ Rewards are credited towards your bonded stake. If you have 100 bonded stake, wh
 
 ## How to Bond
 
-When you have selected the transcoder you would like to delegate your stake towards, return to the explorer and click the “bond” button using your Ethereum enabled browser (Metamask, Parity, Mist, Toshi, Cipher, etc). It will ask you how many token you would like to bond, and have you confirm an Ethereum transaction.
-
-![](https://discourse-cdn-sjc2.com/standard13/uploads/livepeer/original/1X/201858440ec4d6aa99090f8de786758234f5531d.gif)
+When you have selected the transcoder you would like to delegate your stake towards, return to the explorer and click the “bond” button using your Ethereum enabled browser (Metamask, Parity, Mist, Toshi, Cipher, Status.im, etc). It will ask you how many token you would like to bond, and have you confirm an Ethereum transaction.
 
 * Each row is a different transcoder
 * The transcoder page shows a select number of stats. Clicking on a transcocder dives deeper into their profile, where you can explore stats across four tabs
