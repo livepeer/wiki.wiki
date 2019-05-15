@@ -90,7 +90,7 @@ Reward cut is the amount of LPT the **Transcoder will keep** from the round’s 
 # Getting your tokens and rewards
 
 ## Unbonding
-Delegators who want to unbound can do so after the unbonding period which is initialized from the moment of calling bonding manager.unbond() from the transcoder 
+Delegators who want to unbound can do so after the **unbonding period** which is initialized from the moment of calling bonding manager.unbond() from the transcoder 
 
 If you have bonded your token, and you would like to withdraw, then you can do so. From the time you Unbond(), you have to wait the UnbondingPeriod length of time before you can access your token, which may be set at weeks or months.
 
