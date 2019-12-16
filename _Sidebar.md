@@ -7,4 +7,5 @@
 **[Livepeer Media Server](Livepeer-Media-Server)**  
 **[Protocol Specification](https://github.com/livepeer/wiki/blob/master/SPEC.md)**  
 **[Deployed Contract Addresses](Deployed-Contract-Addresses)** . 
+**[Bug Bounty](Bug-Bounty)** .  
 **[Wiki Home](Home)**
