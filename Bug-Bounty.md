@@ -45,4 +45,4 @@ To report the issue through a PGP-encrypted email, here is our pubkey fingerprin
 
 * [Protocol Technical Spec](https://github.com/livepeer/wiki/blob/master/spec/tributary-and-snowmelt/SPEC.md)
 * [Streamflow Technical Spec](https://github.com/livepeer/wiki/blob/master/spec/streamflow/spec.md)
-* [Protocol repository](https://github.com/livepeer/protocol
+* [Protocol repository](https://github.com/livepeer/protocol)
