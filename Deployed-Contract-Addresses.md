@@ -1,1 +1,4 @@
-Moved to https://github.com/livepeer/wiki/blob/master/Deployed-Contract-Addresses.md
+Moved to https://docs.livepeer.org/protocol/reference/deployed
+
+
+
